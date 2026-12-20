@@ -1,0 +1,13 @@
+{
+  "kpi": {
+    "trips_this_month": 124,
+    "active_contracts": 8,
+    "pending_trips": 12,
+    "revenue_mtd": 185000
+  },
+  "recent_trips": [
+    { "id": 101, "origin": "São Paulo", "destination": "Rio de Janeiro", "datetime": "2024-03-15T08:00:00", "passengers": 5, "status": "concluded", "statusTag": "success" },
+    { "id": 102, "origin": "Belo Horizonte", "destination": "Campinas", "datetime": "2024-03-15T10:00:00", "passengers": 3, "status": "in_progress", "statusTag": "warning" },
+    { "id": 103, "origin": "São Paulo", "destination": "Curitiba", "datetime": "2024-03-15T14:00:00", "passengers": 8, "status": "scheduled", "statusTag": "info" }
+  ]
+}

@@ -1,0 +1,833 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ocorrências — TAVRI Corporativo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FBB040',
+        'on-accent': '#2F3C4F',
+        'success': '#16A34A',
+        'on-success': '#FFFFFF',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#15803D',
+        'warning': '#FBB040',
+        'on-warning': '#2F3C4F',
+        'warning-container': '#FEF6E6',
+        'on-warning-container': '#9A5B00',
+        'info': '#506F86',
+        'on-info': '#FFFFFF',
+        'info-container': '#EEF3F7',
+        'on-info-container': '#2F3C4F',
+        'light-primary': '#2F3C4F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#F8FAFC',
+        'light-on-primary-container': '#2F3C4F',
+        'light-secondary': '#506F86',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EEF2F6',
+        'light-on-secondary-container': '#2F3C4F',
+        'light-tertiary': '#506F86',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FEF6E6',
+        'light-on-tertiary-container': '#2F3C4F',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEF2F2',
+        'light-on-error-container': '#B91C1C',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#1E293B',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#F1F5F9',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-surface-container-highest': '#CBD5E1',
+        'light-on-surface': '#1E293B',
+        'light-surface-variant': '#EEF2F6',
+        'light-on-surface-variant': '#506F86',
+        'light-outline': '#94A3B8',
+        'light-outline-variant': '#E2E8F0',
+        'light-inverse-surface': '#2F3C4F',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#FBB040',
+        'dark-primary': '#F8FAFC',
+        'dark-on-primary': '#2F3C4F',
+        'dark-primary-container': '#1E293B',
+        'dark-on-primary-container': '#F8FAFC',
+        'dark-secondary': '#94B0C4',
+        'dark-on-secondary': '#16202C',
+        'dark-secondary-container': '#2F3C4F',
+        'dark-on-secondary-container': '#F1F5F9',
+        'dark-tertiary': '#FBB040',
+        'dark-on-tertiary': '#2F3C4F',
+        'dark-tertiary-container': '#2F3C4F',
+        'dark-on-tertiary-container': '#FEF6E6',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#16202C',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#16202C',
+        'dark-surface-dim': '#16202C',
+        'dark-surface-bright': '#2F3C4F',
+        'dark-surface-container-lowest': '#16202C',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#2F3C4F',
+        'dark-surface-container-high': '#3E4F66',
+        'dark-surface-container-highest': '#506F86',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#2F3C4F',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#2F3C4F',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#2F3C4F',
+        'dark-inverse-primary': '#2F3C4F',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '10px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['15px', { lineHeight: '20px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .sidebar-collapsed { width: 72px !important; }
+    .sidebar-collapsed .sidebar-label,
+    .sidebar-collapsed .sidebar-chevron,
+    .sidebar-collapsed .sidebar-submenu,
+    .sidebar-collapsed .sidebar-section-label,
+    .sidebar-collapsed .sidebar-tenant-meta { display: none !important; }
+    .sidebar-collapsed .sidebar-item { justify-content: center; padding-left: 0; padding-right: 0; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex w-full" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="sidebar-backdrop" class="fixed inset-0 bg-light-primary/30 z-30 lg:hidden hidden" aria-hidden="true"></div>
+
+    <!-- Sidebar Lateral Recolhível (App Shell) -->
+    <aside id="app-sidebar" aria-label="Navegação principal" class="fixed lg:static inset-y-0 left-0 z-40 w-[248px] shrink-0 min-h-[1024px] bg-light-primary text-light-on-primary flex flex-col justify-between border-r border-light-secondary/40 transition-transform duration-surface-enter ease-surface-enter -translate-x-full lg:translate-x-0" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col">
+        <div class="h-16 px-gutter-lg flex items-center justify-between border-b border-light-secondary/40">
+          <a href="../visao-geral-executivo/VisaoGeralExecutivo.html" class="flex items-center gap-gutter-md min-w-0">
+            <div class="w-8 h-8 rounded bg-accent text-on-accent flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">directions_bus</span>
+            </div>
+            <div class="sidebar-label flex flex-col min-w-0">
+              <span class="font-headline text-headline-sm text-light-on-primary leading-tight" data-design-text-token="headline-sm">TAVRI</span>
+            </div>
+          </a>
+          <button id="collapse-sidebar-btn" type="button" aria-label="Recolher menu lateral" class="hidden lg:inline-flex items-center justify-center w-7 h-7 rounded border border-light-secondary/60 bg-light-secondary/30 text-light-on-primary hover:bg-light-secondary transition-colors duration-state-change">
+            <span id="collapse-icon" class="material-symbols-outlined text-[16px]">code</span>
+          </button>
+        </div>
+
+        <nav class="p-gutter-md flex flex-col gap-gutter-xs overflow-y-auto">
+          <a href="../visao-geral-executivo/VisaoGeralExecutivo.html" class="sidebar-item flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">pie_chart</span>
+            <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Visão geral</span>
+          </a>
+
+          <a href="#" class="sidebar-item flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">notifications</span>
+              <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Notificações</span>
+            </span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="sidebar-label inline-flex items-center justify-center min-w-6 h-6 px-gutter-sm rounded-full bg-accent text-on-accent">
+              <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">4</span>
+            </span>
+          </a>
+
+          <div class="flex flex-col">
+            <button type="button" data-submenu-toggle="submenu-comercial" aria-expanded="false" class="sidebar-item w-full flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">business_center</span>
+                <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Comercial</span>
+              </span>
+              <span class="sidebar-chevron material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="submenu-comercial" class="sidebar-submenu hidden pl-9 pr-gutter-sm py-gutter-xs flex flex-col gap-gutter-xs">
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">CRM</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Empresas</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Oportunidades</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Propostas</a>
+            </div>
+          </div>
+
+          <a href="../contratos/Contratos.html" class="sidebar-item flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">description</span>
+            <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Contratos</span>
+          </a>
+
+          <div class="my-gutter-xs border-t border-light-secondary/40"></div>
+          <span class="sidebar-section-label px-gutter-md pt-gutter-xs pb-gutter-xs font-label text-label-sm text-light-on-primary/75 uppercase tracking-wider" data-design-text-token="label-sm">Operação</span>
+
+          <!-- 5. Operações (Submenu aberto, Ocorrências ativo) -->
+          <div class="flex flex-col">
+            <button type="button" data-submenu-toggle="submenu-operacoes" aria-expanded="true" class="sidebar-item w-full flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-[18px] text-accent shrink-0" aria-hidden="true">route</span>
+                <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Operações</span>
+              </span>
+              <span class="sidebar-chevron material-symbols-outlined text-[18px]" aria-hidden="true">expand_less</span>
+            </button>
+            <div id="submenu-operacoes" class="sidebar-submenu pl-9 pr-gutter-sm py-gutter-xs flex flex-col gap-gutter-xs">
+              <a href="../painel-operacional/PainelOperacional.html" class="py-1 px-gutter-sm rounded font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Painel operacional</a>
+              <a href="../passageiros/Passageiros.html" class="py-1 px-gutter-sm rounded font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Passageiros</a>
+              <a href="../linhas-itinerarios/LinhasItinerarios.html" class="py-1 px-gutter-sm rounded font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Linhas e itinerários</a>
+              <a href="../programacao-viagens/ProgramacaoViagens.html" class="py-1 px-gutter-sm rounded font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Programação</a>
+              <a href="../programacao-viagens/ProgramacaoViagens.html" class="py-1 px-gutter-sm rounded font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Viagens</a>
+              <a href="#" aria-current="page" class="py-1 px-gutter-sm rounded bg-light-secondary-container font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Ocorrências</a>
+            </div>
+          </div>
+
+          <div class="flex flex-col">
+            <button type="button" data-submenu-toggle="submenu-frota" aria-expanded="false" class="sidebar-item w-full flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">airport_shuttle</span>
+                <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Frota</span>
+              </span>
+              <span class="sidebar-chevron material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="submenu-frota" class="sidebar-submenu hidden pl-9 pr-gutter-sm py-gutter-xs flex flex-col gap-gutter-xs">
+              <a href="../frota/Frota.html" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Veículos</a>
+              <a href="../frota/Frota.html" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Manutenções</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Documentos</a>
+            </div>
+          </div>
+
+          <div class="flex flex-col">
+            <button type="button" data-submenu-toggle="submenu-pessoas" aria-expanded="false" class="sidebar-item w-full flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">group</span>
+                <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Pessoas</span>
+              </span>
+              <span class="sidebar-chevron material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="submenu-pessoas" class="sidebar-submenu hidden pl-9 pr-gutter-sm py-gutter-xs flex flex-col gap-gutter-xs">
+              <a href="../motoristas-escalas/MotoristasEscalas.html" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Motoristas</a>
+              <a href="../motoristas-escalas/MotoristasEscalas.html" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Escalas</a>
+              <a href="../gestao-usuarios-permissoes/GestaoUsuariosPermissoes.html" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Usuários e permissões</a>
+            </div>
+          </div>
+
+          <div class="flex flex-col">
+            <button type="button" data-submenu-toggle="submenu-financeiro" aria-expanded="false" class="sidebar-item w-full flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">payments</span>
+                <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Financeiro</span>
+              </span>
+              <span class="sidebar-chevron material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="submenu-financeiro" class="sidebar-submenu hidden pl-9 pr-gutter-sm py-gutter-xs flex flex-col gap-gutter-xs">
+              <a href="../financeiro/Financeiro.html" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Visão financeira</a>
+              <a href="../financeiro/Financeiro.html" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Medições</a>
+              <a href="../financeiro/Financeiro.html" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Contas a receber</a>
+            </div>
+          </div>
+
+          <div class="my-gutter-xs border-t border-light-secondary/40"></div>
+          <span class="sidebar-section-label px-gutter-md pt-gutter-xs pb-gutter-xs font-label text-label-sm text-light-on-primary/75 uppercase tracking-wider" data-design-text-token="label-sm">Gestão</span>
+
+          <a href="#" class="sidebar-item flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">bar_chart</span>
+            <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Relatórios</span>
+          </a>
+
+          <a href="#" class="sidebar-item flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">folder_open</span>
+            <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Documentos</span>
+          </a>
+
+          <a href="../configuracoes-sistema/ConfiguracoesSistema.html" class="sidebar-item flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">settings</span>
+            <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Configurações</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md border-t border-light-secondary/40">
+        <button type="button" class="sidebar-item w-full flex items-center justify-between gap-gutter-sm px-gutter-sm py-gutter-xs rounded hover:bg-light-secondary/40 transition-colors duration-state-change">
+          <span class="flex items-center gap-gutter-sm min-w-0">
+            <span class="w-7 h-7 rounded bg-accent text-on-accent flex items-center justify-center shrink-0">
+              <span class="font-label text-label-md text-on-accent" data-design-text-token="label-md">T</span>
+            </span>
+            <span class="sidebar-tenant-meta flex flex-col items-start min-w-0">
+              <span class="font-label text-label-md text-light-on-primary leading-tight" data-design-text-token="label-md">TAVRI Transportes</span>
+              <span class="font-body text-body-sm text-light-on-primary/70 leading-tight" data-design-text-token="body-sm">Plano Enterprise</span>
+            </span>
+          </span>
+          <span class="sidebar-chevron material-symbols-outlined text-[16px] text-light-on-primary/70" aria-hidden="true">unfold_more</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Column -->
+    <div class="flex-1 min-w-0 flex flex-col bg-light-surface-container-low">
+
+      <!-- Global Header -->
+      <header class="sticky top-0 z-20 h-16 bg-light-surface border-b border-light-outline-variant px-gutter-lg lg:px-gutter-xl flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <button id="mobile-menu-btn" type="button" aria-label="Abrir menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface-variant hover:bg-light-secondary-container">
+            <span class="material-symbols-outlined text-[20px]">menu</span>
+          </button>
+
+          <div class="hidden sm:flex relative items-center w-64 md:w-80">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" aria-label="Busca global" placeholder="Buscar contrato, linha ou placa..." class="w-full pl-9 pr-14 py-1.5 rounded bg-light-surface border border-light-outline-variant text-body-sm font-body text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            <span class="absolute right-2 px-1.5 py-0.5 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant pointer-events-none" data-design-text-token="mono-sm">⌘ F</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm lg:gap-gutter-md">
+          <div class="hidden md:flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">location_on</span>
+            <select aria-label="Selecionar filial" class="rounded bg-light-surface border border-light-outline-variant py-1.5 pl-gutter-sm pr-7 font-label text-label-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="all">Todas as filiais (3)</option>
+              <option value="sp">Filial SP Capital</option>
+              <option value="campinas">Filial Campinas</option>
+              <option value="abc">Filial ABC Paulista</option>
+            </select>
+          </div>
+
+          <button type="button" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-1.5 rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-secondary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">help</span>
+            <span class="font-label text-label-md" data-design-text-token="label-md">Central de ajuda</span>
+          </button>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Abrir notificações" class="relative inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface-variant hover:bg-light-secondary-container hover:text-light-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">notifications</span>
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Notificações não lidas" class="absolute top-2 right-2 w-2 h-2 rounded-full bg-light-primary"></span>
+          </button>
+
+          <button type="button" class="flex items-center gap-gutter-sm pl-gutter-xs pr-gutter-xs py-1 rounded hover:bg-light-secondary-container transition-colors duration-state-change">
+            <div class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span class="font-label text-label-md" data-design-text-token="label-md">RM</span>
+            </div>
+            <span class="hidden xl:inline font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Ricardo M.</span>
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content Area -->
+      <main class="flex-1 p-gutter-lg lg:p-page-margin pb-24 max-w-[1440px] w-full mx-auto flex flex-col gap-gutter-xl">
+
+        <!-- Breadcrumb + Page Title -->
+        <section class="flex flex-col gap-gutter-md">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">TAVRI</span>
+            <span class="material-symbols-outlined text-[14px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Operações</span>
+            <span class="material-symbols-outlined text-[14px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Central de ocorrências</span>
+          </nav>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Ocorrências</h1>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Central de incidentes operacionais, desvios de horário, falhas mecânicas e acompanhamento de SLA.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-surface text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Exportar relatório</span>
+              </button>
+              <button id="open-new-occ-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Registrar ocorrência</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4 KPI Cards -->
+        <section aria-label="Indicadores de ocorrências" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <article class="h-full p-gutter-lg rounded-md bg-light-surface border border-light-outline-variant flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Ocorrências abertas</span>
+              <span class="material-symbols-outlined text-[18px] text-light-error" aria-hidden="true">report_problem</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">7 ativas</span>
+              <span class="font-body text-body-sm text-light-error" data-design-text-token="body-sm">2 críticas · 5 moderadas</span>
+            </div>
+          </article>
+
+          <article class="h-full p-gutter-lg rounded-md bg-light-surface border border-light-outline-variant flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Em tratativa</span>
+              <span class="material-symbols-outlined text-[18px] text-warning" aria-hidden="true">pending_actions</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">4 registros</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Responsáveis atribuídos</span>
+            </div>
+          </article>
+
+          <article class="h-full p-gutter-lg rounded-md bg-light-surface border border-light-outline-variant flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Tempo médio resolução</span>
+              <span class="material-symbols-outlined text-[18px] text-info" aria-hidden="true">timer</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">42 min</span>
+              <span class="font-body text-body-sm text-on-success-container tabular-nums" data-design-text-token="body-sm">Meta SLA: 60 min</span>
+            </div>
+          </article>
+
+          <article class="h-full p-gutter-lg rounded-md bg-light-surface border border-light-outline-variant flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Resolvidas (Dez/26)</span>
+              <span class="material-symbols-outlined text-[18px] text-on-success-container" aria-hidden="true">verified</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">38 ocorrências</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">94,7% dentro do SLA</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Filter Bar -->
+        <section aria-label="Filtros de ocorrências" class="p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-low grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-gutter-md items-center">
+          <div class="lg:col-span-4 relative flex items-center">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+            <input id="occ-search" type="search" placeholder="Buscar protocolo, linha ou contrato..." class="w-full pl-9 pr-3 py-1.5 rounded bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+          <div class="lg:col-span-3">
+            <select id="occ-severity-filter" aria-label="Filtrar por gravidade" class="w-full rounded bg-light-surface border border-light-outline-variant py-1.5 px-gutter-sm font-label text-label-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="all">Todas as gravidades</option>
+              <option value="Crítica">Gravidade Crítica</option>
+              <option value="Alta">Gravidade Alta</option>
+              <option value="Média">Gravidade Média</option>
+              <option value="Baixa">Gravidade Baixa</option>
+            </select>
+          </div>
+          <div class="lg:col-span-3">
+            <select id="occ-status-filter" aria-label="Filtrar por status" class="w-full rounded bg-light-surface border border-light-outline-variant py-1.5 px-gutter-sm font-label text-label-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="all">Todos os status</option>
+              <option value="Aberta">Aberta</option>
+              <option value="Em tratativa">Em tratativa</option>
+              <option value="Resolvida">Resolvida</option>
+            </select>
+          </div>
+          <div class="lg:col-span-2 flex justify-end">
+            <button id="reset-occ-filters" type="button" class="inline-flex items-center gap-1 px-gutter-md py-1.5 rounded border border-light-outline-variant bg-light-surface font-label text-label-md text-light-on-surface hover:bg-light-surface-container">
+              <span data-design-text-token="label-md">Limpar filtros</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Occurrences Table -->
+        <section aria-label="Lista de ocorrências" class="rounded-md border border-light-outline-variant bg-light-surface overflow-x-auto">
+          <table class="w-full text-left border-collapse min-w-[860px]">
+            <thead>
+              <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Protocolo / Abertura</th>
+                <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Ocorrência / Linha</th>
+                <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Contrato / Empresa</th>
+                <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Gravidade</th>
+                <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Responsável</th>
+                <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Status</th>
+                <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant text-right" data-design-text-token="label-md">Ação</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant">
+              <tr class="occ-row hover:bg-light-surface-container-low" data-severity="Crítica" data-status="Aberta">
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex flex-col">
+                    <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">OC-2026-0891</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">19/12/2026 · 06:42</span>
+                  </div>
+                </td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex flex-col">
+                    <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Falha elétrica em embarque</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">L-208 · Veículo VGN-4821</span>
+                  </div>
+                </td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex flex-col">
+                    <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Metalúrgica Sul S.A.</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">CTR-2025-008</span>
+                  </div>
+                </td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <span class="inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-light-error-container text-light-on-error-container">
+                    <span class="material-symbols-outlined text-[14px]" aria-hidden="true">priority_high</span>
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">Crítica</span>
+                  </span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Fernanda Rocha (CCO)</td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <span class="inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-light-error-container text-light-on-error-container">
+                    <span class="material-symbols-outlined text-[14px]" aria-hidden="true">error</span>
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">Aberta</span>
+                  </span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md text-right">
+                  <button type="button" class="open-occ-btn px-gutter-md py-1 rounded bg-light-primary text-light-on-primary font-label text-label-md" data-occ-id="OC-2026-0891" data-occ-title="Falha elétrica em embarque · L-208" data-occ-company="Metalúrgica Sul S.A. (CTR-2025-008)">
+                    <span data-design-text-token="label-md">Ver tratativa</span>
+                  </button>
+                </td>
+              </tr>
+
+              <tr class="occ-row hover:bg-light-surface-container-low" data-severity="Alta" data-status="Em tratativa">
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex flex-col">
+                    <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">OC-2026-0890</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">19/12/2026 · 06:18</span>
+                  </div>
+                </td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex flex-col">
+                    <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Atraso por bloqueio na Marginal</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">L-104 · Desvio +14 min</span>
+                  </div>
+                </td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex flex-col">
+                    <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">BioFarma Labs Ltda</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">CTR-2026-014</span>
+                  </div>
+                </td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <span class="inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-warning-container text-on-warning-container">
+                    <span class="material-symbols-outlined text-[14px]" aria-hidden="true">warning</span>
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">Alta</span>
+                  </span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Ricardo M. (Operações)</td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <span class="inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-warning-container text-on-warning-container">
+                    <span class="material-symbols-outlined text-[14px]" aria-hidden="true">sync</span>
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">Em tratativa</span>
+                  </span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md text-right">
+                  <button type="button" class="open-occ-btn px-gutter-md py-1 rounded border border-light-outline-variant bg-light-surface hover:bg-light-surface-container-low font-label text-label-md" data-occ-id="OC-2026-0890" data-occ-title="Atraso por bloqueio na Marginal · L-104" data-occ-company="BioFarma Labs Ltda (CTR-2026-014)">
+                    <span data-design-text-token="label-md">Ver tratativa</span>
+                  </button>
+                </td>
+              </tr>
+
+              <tr class="occ-row hover:bg-light-surface-container-low" data-severity="Média" data-status="Em tratativa">
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex flex-col">
+                    <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">OC-2026-0888</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">18/12/2026 · 18:10</span>
+                  </div>
+                </td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex flex-col">
+                    <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Ar-condicionado com baixa vazão</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">L-315 · Veículo VGN-3109</span>
+                  </div>
+                </td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex flex-col">
+                    <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Grupo Logística Paulista</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">CTR-2026-019</span>
+                  </div>
+                </td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <span class="inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-info-container text-on-info-container">
+                    <span class="material-symbols-outlined text-[14px]" aria-hidden="true">info</span>
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">Média</span>
+                  </span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Thiago Almeida (Frota)</td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <span class="inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-warning-container text-on-warning-container">
+                    <span class="material-symbols-outlined text-[14px]" aria-hidden="true">sync</span>
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">Em tratativa</span>
+                  </span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md text-right">
+                  <button type="button" class="open-occ-btn px-gutter-md py-1 rounded border border-light-outline-variant bg-light-surface hover:bg-light-surface-container-low font-label text-label-md" data-occ-id="OC-2026-0888" data-occ-title="Ar-condicionado com baixa vazão · L-315" data-occ-company="Grupo Logística Paulista (CTR-2026-019)">
+                    <span data-design-text-token="label-md">Ver tratativa</span>
+                  </button>
+                </td>
+              </tr>
+
+              <tr class="occ-row hover:bg-light-surface-container-low" data-severity="Baixa" data-status="Resolvida">
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex flex-col">
+                    <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">OC-2026-0885</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">18/12/2026 · 07:55</span>
+                  </div>
+                </td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex flex-col">
+                    <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Solicitação de ajuste de parada</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">L-402 · Ponto Metrô Butantã</span>
+                  </div>
+                </td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex flex-col">
+                    <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">TechPark Corporativo</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">CTR-2026-022</span>
+                  </div>
+                </td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <span class="inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant">
+                    <span class="material-symbols-outlined text-[14px]" aria-hidden="true">low_priority</span>
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">Baixa</span>
+                  </span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Fernanda Rocha (CCO)</td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <span class="inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container">
+                    <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">Resolvida</span>
+                  </span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md text-right">
+                  <button type="button" class="open-occ-btn px-gutter-md py-1 rounded border border-light-outline-variant bg-light-surface hover:bg-light-surface-container-low font-label text-label-md" data-occ-id="OC-2026-0885" data-occ-title="Solicitação de ajuste de parada · L-402" data-occ-company="TechPark Corporativo (CTR-2026-022)">
+                    <span data-design-text-token="label-md">Ver tratativa</span>
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Slide-over Drawer: Tratativa da Ocorrência -->
+  <div id="occ-detail-drawer" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-labelledby="occ-drawer-title">
+    <div id="occ-drawer-backdrop" class="fixed inset-0 bg-light-primary/30"></div>
+    <div class="fixed inset-y-0 right-0 w-full max-w-lg bg-light-surface border-l border-light-outline-variant p-gutter-xl flex flex-col justify-between overflow-y-auto z-10">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-start justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+          <div class="flex flex-col gap-0.5">
+            <span id="occ-drawer-id" class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">OC-2026-0891</span>
+            <h2 id="occ-drawer-title" class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Falha elétrica em embarque · L-208</h2>
+            <span id="occ-drawer-company" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Metalúrgica Sul S.A. (CTR-2025-008)</span>
+          </div>
+          <button id="close-occ-drawer" type="button" aria-label="Fechar tratativa" class="w-8 h-8 rounded flex items-center justify-center hover:bg-light-secondary-container">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Timeline e comentários</h3>
+          <ol class="flex flex-col gap-gutter-md border-l border-light-outline-variant pl-gutter-md ml-2">
+            <li class="flex flex-col">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">06:42 · Motorista Marcos Vinícius</span>
+              <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Alerta de alternador no painel durante embarque em Santo André. Veículo parado com segurança.</span>
+            </li>
+            <li class="flex flex-col">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">06:48 · Fernanda Rocha (CCO)</span>
+              <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Acionado veículo reserva VGN-4829 da garagem ABC. Previsão de transbordo em 12 min.</span>
+            </li>
+          </ol>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Anexos</span>
+          <div class="flex flex-wrap gap-gutter-sm">
+            <span class="inline-flex items-center gap-1 px-gutter-sm py-1 rounded border border-light-outline-variant bg-light-surface-container-low font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">attach_file</span> painel-vgn4821.jpg
+            </span>
+          </div>
+        </div>
+
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Registrar resolução / atualização</span>
+          <textarea rows="3" placeholder="Descreva a ação tomada e o status final..." class="rounded border border-light-outline-variant p-gutter-sm font-body text-body-sm"></textarea>
+        </label>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-end gap-gutter-sm">
+        <button id="close-occ-drawer-btn" type="button" class="px-gutter-lg py-gutter-sm rounded border border-light-outline-variant font-label text-label-md">Fechar</button>
+        <button id="resolve-occ-btn" type="button" class="px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-md">Concluir ocorrência</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Registrar Ocorrência -->
+  <div id="new-occ-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-gutter-lg" role="dialog" aria-modal="true" aria-labelledby="new-occ-title">
+    <div id="new-occ-backdrop" class="fixed inset-0 bg-light-primary/30"></div>
+    <div class="relative z-10 w-full max-w-lg rounded-md bg-light-surface border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-md">
+        <h2 id="new-occ-title" class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Registrar ocorrência</h2>
+        <button id="close-new-occ-btn" type="button" aria-label="Fechar" class="w-8 h-8 rounded flex items-center justify-center hover:bg-light-secondary-container">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <form id="new-occ-form" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Título da ocorrência *</span>
+          <input type="text" required placeholder="Ex: Atraso por interdição viária" class="rounded border border-light-outline-variant py-1.5 px-gutter-sm font-body text-body-sm">
+        </label>
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Contrato / Linha *</span>
+            <select class="rounded border border-light-outline-variant py-1.5 px-gutter-sm font-body text-body-sm">
+              <option>CTR-2026-014 · L-104 (BioFarma)</option>
+              <option>CTR-2025-008 · L-208 (Metalúrgica Sul)</option>
+              <option>CTR-2026-019 · L-315 (Logística Paulista)</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Gravidade *</span>
+            <select class="rounded border border-light-outline-variant py-1.5 px-gutter-sm font-body text-body-sm">
+              <option>Crítica</option>
+              <option>Alta</option>
+              <option>Média</option>
+              <option>Baixa</option>
+            </select>
+          </label>
+        </div>
+        <div class="flex items-center justify-end gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+          <button type="button" id="cancel-new-occ-btn" class="px-gutter-lg py-gutter-sm rounded border border-light-outline-variant font-label text-label-md">Cancelar</button>
+          <button type="submit" class="px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-md">Abrir protocolo</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const sidebar = document.getElementById('app-sidebar');
+      const collapseBtn = document.getElementById('collapse-sidebar-btn');
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const backdrop = document.getElementById('sidebar-backdrop');
+      if (collapseBtn) collapseBtn.addEventListener('click', () => sidebar.classList.toggle('sidebar-collapsed'));
+      if (mobileBtn) mobileBtn.addEventListener('click', () => { sidebar.classList.remove('-translate-x-full'); backdrop.classList.remove('hidden'); });
+      if (backdrop) backdrop.addEventListener('click', () => { sidebar.classList.add('-translate-x-full'); backdrop.classList.add('hidden'); });
+
+      document.querySelectorAll('[data-submenu-toggle]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const target = document.getElementById(btn.getAttribute('data-submenu-toggle'));
+          const expanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!expanded));
+          if (target) target.classList.toggle('hidden');
+        });
+      });
+
+      const searchInput = document.getElementById('occ-search');
+      const sevFilter = document.getElementById('occ-severity-filter');
+      const statusFilter = document.getElementById('occ-status-filter');
+      const rows = document.querySelectorAll('.occ-row');
+      function applyFilters() {
+        const q = (searchInput.value || '').toLowerCase();
+        const sv = sevFilter.value;
+        const st = statusFilter.value;
+        rows.forEach(r => {
+          const ok = (!q || r.textContent.toLowerCase().includes(q)) &&
+                     (sv === 'all' || r.getAttribute('data-severity') === sv) &&
+                     (st === 'all' || r.getAttribute('data-status') === st);
+          r.toggleAttribute('hidden', !ok);
+        });
+      }
+      [searchInput, sevFilter, statusFilter].forEach(el => el && el.addEventListener('input', applyFilters));
+      document.getElementById('reset-occ-filters').addEventListener('click', () => {
+        searchInput.value = ''; sevFilter.value = 'all'; statusFilter.value = 'all'; applyFilters();
+      });
+
+      const drawer = document.getElementById('occ-detail-drawer');
+      document.querySelectorAll('.open-occ-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.getElementById('occ-drawer-id').textContent = btn.getAttribute('data-occ-id');
+          document.getElementById('occ-drawer-title').textContent = btn.getAttribute('data-occ-title');
+          document.getElementById('occ-drawer-company').textContent = btn.getAttribute('data-occ-company');
+          drawer.classList.remove('hidden');
+        });
+      });
+      ['close-occ-drawer', 'close-occ-drawer-btn', 'resolve-occ-btn', 'occ-drawer-backdrop'].forEach(id => {
+        document.getElementById(id).addEventListener('click', () => drawer.classList.add('hidden'));
+      });
+
+      const modal = document.getElementById('new-occ-modal');
+      document.getElementById('open-new-occ-btn').addEventListener('click', () => { modal.classList.remove('hidden'); modal.classList.add('flex'); });
+      ['close-new-occ-btn', 'cancel-new-occ-btn', 'new-occ-backdrop'].forEach(id => {
+        document.getElementById(id).addEventListener('click', () => { modal.classList.add('hidden'); modal.classList.remove('flex'); });
+      });
+      document.getElementById('new-occ-form').addEventListener('submit', e => { e.preventDefault(); modal.classList.add('hidden'); modal.classList.remove('flex'); });
+    })();
+  </script>
+
+
+</body></html>

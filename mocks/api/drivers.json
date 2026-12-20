@@ -1,0 +1,7 @@
+{
+  "drivers": [
+    { "id": 1, "name": "Carlos Silva", "cnh": "123456789012345", "phone": "(11) 99999-1111", "email": "carlos@tavri.com", "status": "active", "statusTag": "success", "vehicle": "ABC-1234", "license_expiry": "2025-06-30" },
+    { "id": 2, "name": "Maria Santos", "cnh": "987654321098765", "phone": "(11) 99999-2222", "email": "maria@tavri.com", "status": "active", "statusTag": "success", "vehicle": "DEF-5678", "license_expiry": "2025-03-15" },
+    { "id": 3, "name": "João Pereira", "cnh": "456789123056789", "phone": "(11) 99999-3333", "email": "joao@tavri.com", "status": "medical_leave", "statusTag": "warning", "vehicle": "GHI-9012", "license_expiry": "2024-12-31" }
+  ]
+}

@@ -1,0 +1,559 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiência do Motorista — TAVRI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FBB040',
+        'on-accent': '#2F3C4F',
+        'success': '#16A34A',
+        'on-success': '#FFFFFF',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#15803D',
+        'warning': '#FBB040',
+        'on-warning': '#2F3C4F',
+        'warning-container': '#FEF6E6',
+        'on-warning-container': '#9A5B00',
+        'info': '#506F86',
+        'on-info': '#FFFFFF',
+        'info-container': '#EEF3F7',
+        'on-info-container': '#2F3C4F',
+        'light-primary': '#2F3C4F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#F8FAFC',
+        'light-on-primary-container': '#2F3C4F',
+        'light-secondary': '#506F86',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EEF2F6',
+        'light-on-secondary-container': '#2F3C4F',
+        'light-tertiary': '#506F86',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FEF6E6',
+        'light-on-tertiary-container': '#2F3C4F',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEF2F2',
+        'light-on-error-container': '#B91C1C',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#1E293B',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#F1F5F9',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-surface-container-highest': '#CBD5E1',
+        'light-on-surface': '#1E293B',
+        'light-surface-variant': '#EEF2F6',
+        'light-on-surface-variant': '#506F86',
+        'light-outline': '#94A3B8',
+        'light-outline-variant': '#E2E8F0',
+        'light-inverse-surface': '#2F3C4F',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#FBB040',
+        'dark-primary': '#F8FAFC',
+        'dark-on-primary': '#2F3C4F',
+        'dark-primary-container': '#1E293B',
+        'dark-on-primary-container': '#F8FAFC',
+        'dark-secondary': '#94B0C4',
+        'dark-on-secondary': '#16202C',
+        'dark-secondary-container': '#2F3C4F',
+        'dark-on-secondary-container': '#F1F5F9',
+        'dark-tertiary': '#FBB040',
+        'dark-on-tertiary': '#2F3C4F',
+        'dark-tertiary-container': '#2F3C4F',
+        'dark-on-tertiary-container': '#FEF6E6',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#16202C',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#16202C',
+        'dark-surface-dim': '#16202C',
+        'dark-surface-bright': '#2F3C4F',
+        'dark-surface-container-lowest': '#16202C',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#2F3C4F',
+        'dark-surface-container-high': '#3E4F66',
+        'dark-surface-container-highest': '#506F86',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#2F3C4F',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#2F3C4F',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#2F3C4F',
+        'dark-inverse-primary': '#2F3C4F',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '10px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['15px', { lineHeight: '20px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface-container text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col w-full max-w-[480px] mx-auto bg-light-surface-container-low border-x border-light-outline-variant" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Mobile App Top Bar -->
+    <header class="sticky top-0 z-20 h-16 bg-light-primary text-light-on-primary border-b border-light-secondary/40 px-gutter-lg flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <div class="w-9 h-9 rounded bg-accent text-on-accent flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">directions_bus</span>
+        </div>
+        <div class="flex flex-col min-w-0">
+          <span class="font-headline text-headline-sm text-light-on-primary leading-tight" data-design-text-token="headline-sm">TAVRI Motorista</span>
+          <span class="font-mono text-mono-sm text-accent leading-tight" data-design-text-token="mono-sm">Carlos E. · VGN-4821</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-xs shrink-0">
+        <span class="inline-flex items-center gap-1 px-gutter-sm py-1 rounded-full bg-success-container text-on-success-container">
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">radio_button_checked</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Em serviço</span>
+        </span>
+        <a href="../autenticacao-onboarding/AutenticacaoOnboarding.html" class="min-h-[36px] px-gutter-sm py-1 rounded border border-light-secondary bg-light-secondary/25 text-light-on-primary hover:bg-light-secondary/45 inline-flex items-center gap-1" aria-label="Sair do aplicativo do motorista">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">logout</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Sair</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Mobile Content -->
+    <main class="flex-1 p-gutter-lg pb-24 flex flex-col gap-gutter-lg">
+
+      <!-- Safety Notice: Vehicle Stopped Rule -->
+      <div role="note" class="p-gutter-md rounded-md bg-warning-container border border-accent text-on-warning-container flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">local_parking</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Opere o aplicativo apenas com o veículo parado e em local seguro.</span>
+      </div>
+
+      <!-- View Switcher Tabs (Large Touch Targets) -->
+      <div class="grid grid-cols-3 gap-gutter-xs p-1 rounded-md bg-light-surface border border-light-outline-variant" role="tablist" aria-label="Navegação do motorista">
+        <button type="button" role="tab" data-drv-tab="atual" aria-selected="true" class="drv-tab py-2.5 px-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-md text-center">
+          <span data-design-text-token="label-md">Viagem atual</span>
+        </button>
+        <button type="button" role="tab" data-drv-tab="minhas" aria-selected="false" class="drv-tab py-2.5 px-gutter-sm rounded text-light-on-surface-variant font-label text-label-md text-center">
+          <span data-design-text-token="label-md">Minhas viagens</span>
+        </button>
+        <button type="button" role="tab" data-drv-tab="embarque" aria-selected="false" class="drv-tab py-2.5 px-gutter-sm rounded text-light-on-surface-variant font-label text-label-md text-center">
+          <span data-design-text-token="label-md">Embarque</span>
+        </button>
+      </div>
+
+      <!-- PANEL 1: Viagem atual -->
+      <section id="drv-panel-atual" class="drv-panel flex flex-col gap-gutter-lg">
+
+        <!-- Active Trip Card -->
+        <article class="p-gutter-lg rounded-md border-2 border-light-primary bg-light-surface flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span id="active-trip-code" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">VG-1912-01 · L-104</span>
+            <span id="trip-state-badge" class="inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-info-container text-on-info-container">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">directions_bus</span>
+              <span id="trip-state-label" class="font-label text-label-sm" data-design-text-token="label-sm">Em andamento</span>
+            </span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 id="active-trip-route" class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Barra Funda → Jaguaré</h1>
+            <span id="active-trip-meta" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">BioFarma Labs Ltda · Turno Manhã</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-md p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant">
+            <div class="flex flex-col">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Horário previsto</span>
+              <span id="active-trip-time" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">05:40 → 06:35</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Veículo / Lotação</span>
+              <span id="active-trip-vehicle" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">VGN-4821 · 42/46</span>
+            </div>
+          </div>
+
+          <!-- Large High-Contrast Action Buttons -->
+          <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+            <button id="primary-trip-action-btn" type="button" class="w-full min-h-[52px] px-gutter-lg py-gutter-md rounded bg-light-primary text-light-on-primary flex items-center justify-center gap-gutter-sm hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <span class="material-symbols-outlined text-[22px] text-accent" aria-hidden="true">task_alt</span>
+              <span id="primary-trip-action-label" class="font-label text-label-lg" data-design-text-token="label-lg">Concluir viagem (veículo parado)</span>
+            </button>
+            <button id="open-event-modal-btn" type="button" class="w-full min-h-[48px] px-gutter-lg py-gutter-sm rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-surface-container-low flex items-center justify-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] text-light-error" aria-hidden="true">report_problem</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Registrar evento ou ocorrência</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Itinerary Stops Summary -->
+        <div class="p-gutter-lg rounded-md border border-light-outline-variant bg-light-surface flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 id="active-itinerary-title" class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Itinerário da linha L-104</h2>
+            <span id="active-itinerary-count" class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">4 paradas</span>
+          </div>
+          <ol id="active-itinerary-list" class="flex flex-col gap-gutter-md border-l-2 border-light-outline-variant pl-gutter-md ml-2">
+            <li class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">1. Terminal Barra Funda</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Embarque concluído (22 pass.)</span>
+              </div>
+              <span class="font-mono text-mono-sm text-on-success-container tabular-nums" data-design-text-token="mono-sm">05:41</span>
+            </li>
+            <li class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">2. Av. Pompeia, 840</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Embarque concluído (11 pass.)</span>
+              </div>
+              <span class="font-mono text-mono-sm text-on-success-container tabular-nums" data-design-text-token="mono-sm">05:56</span>
+            </li>
+            <li class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">3. Marginal Tietê · Ponte Remédios</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Embarque concluído (9 pass.)</span>
+              </div>
+              <span class="font-mono text-mono-sm text-on-success-container tabular-nums" data-design-text-token="mono-sm">06:14</span>
+            </li>
+            <li class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">4. BioFarma Unidade Jaguaré</span>
+                <span class="font-body text-body-sm text-on-info-container" data-design-text-token="body-sm">Destino final previsto</span>
+              </div>
+              <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">06:35</span>
+            </li>
+          </ol>
+        </div>
+
+      </section>
+
+      <!-- PANEL 2: Minhas viagens -->
+      <section id="drv-panel-minhas" hidden class="drv-panel flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Escala de hoje (19/12/2026)</h2>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Toque para abrir</span>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <button type="button" data-trip-id="VG-1912-01" class="drv-trip-card w-full text-left p-gutter-md rounded-md border-2 border-light-primary bg-light-surface flex items-center justify-between gap-gutter-sm hover:bg-light-surface-container-low">
+            <div class="flex flex-col">
+              <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">05:40 → 06:35 · L-104</span>
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Barra Funda → Jaguaré</span>
+            </div>
+            <span class="px-gutter-sm py-0.5 rounded-full bg-info-container text-on-info-container font-label text-label-sm">Em andamento</span>
+          </button>
+          <button type="button" data-trip-id="VG-1912-02" class="drv-trip-card w-full text-left p-gutter-md rounded-md border border-light-outline-variant bg-light-surface flex items-center justify-between gap-gutter-sm hover:bg-light-surface-container-low">
+            <div class="flex flex-col">
+              <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">13:20 → 14:25 · L-104</span>
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Jaguaré → Barra Funda</span>
+            </div>
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-sm">Confirmada</span>
+          </button>
+          <button type="button" data-trip-id="VG-1912-03" class="drv-trip-card w-full text-left p-gutter-md rounded-md border border-light-outline-variant bg-light-surface flex items-center justify-between gap-gutter-sm hover:bg-light-surface-container-low">
+            <div class="flex flex-col">
+              <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">17:30 → 18:30 · L-104</span>
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Jaguaré → Barra Funda</span>
+            </div>
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-sm">Programada</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- PANEL 3: Embarque (Habilitado pelo contrato) -->
+      <section id="drv-panel-embarque" hidden class="drv-panel flex flex-col gap-gutter-md">
+        <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between">
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Registro de embarque habilitado</span>
+          <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">42 / 46</span>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="p-gutter-md rounded-md border border-light-outline-variant bg-light-surface flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Ana Beatriz Oliveira</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Parada: Barra Funda</span>
+            </div>
+            <button type="button" class="checkin-btn min-h-[40px] px-gutter-md py-1.5 rounded bg-success-container text-on-success-container font-label text-label-md">Embarcou</button>
+          </div>
+          <div class="p-gutter-md rounded-md border border-light-outline-variant bg-light-surface flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Bruno Henrique Santos</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Parada: Av. Pompeia, 840</span>
+            </div>
+            <button type="button" class="checkin-btn min-h-[40px] px-gutter-md py-1.5 rounded bg-success-container text-on-success-container font-label text-label-md">Embarcou</button>
+          </div>
+          <div class="p-gutter-md rounded-md border border-light-outline-variant bg-light-surface flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Diego Martins</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Parada: Marginal Tietê</span>
+            </div>
+            <button type="button" class="checkin-btn min-h-[40px] px-gutter-md py-1.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md">Confirmar</button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Modal: Registrar evento / ocorrência (Veículo parado) -->
+  <div id="drv-event-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="drv-event-title">
+    <div id="drv-event-backdrop" class="fixed inset-0 bg-light-primary/30"></div>
+    <div class="relative z-10 w-full max-w-[440px] rounded-md bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+        <h2 id="drv-event-title" class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Registrar evento (veículo parado)</h2>
+        <button id="close-event-modal-btn" type="button" aria-label="Fechar" class="w-8 h-8 rounded flex items-center justify-center hover:bg-light-secondary-container">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <form id="drv-event-form" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Motivo rápido *</span>
+          <select class="min-h-[44px] rounded border border-light-outline-variant px-gutter-sm font-body text-body-md">
+            <option>Atraso por trânsito intenso</option>
+            <option>Alerta mecânico / painel</option>
+            <option>Parada bloqueada / desvio</option>
+            <option>Passageiro ausente</option>
+          </select>
+        </label>
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Observação breve</span>
+          <textarea rows="2" placeholder="Opcional..." class="rounded border border-light-outline-variant p-gutter-sm font-body text-body-sm"></textarea>
+        </label>
+        <button type="submit" class="w-full min-h-[48px] rounded bg-light-primary text-light-on-primary font-label text-label-lg">Enviar ao CCO</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('.drv-tab');
+      const panels = document.querySelectorAll('.drv-panel');
+
+      function activateTab(id) {
+        tabs.forEach(x => {
+          const active = x.getAttribute('data-drv-tab') === id;
+          x.setAttribute('aria-selected', String(active));
+          x.classList.toggle('bg-light-primary', active);
+          x.classList.toggle('text-light-on-primary', active);
+          x.classList.toggle('text-light-on-surface-variant', !active);
+        });
+        panels.forEach(p => p.toggleAttribute('hidden', p.id !== 'drv-panel-' + id));
+      }
+
+      tabs.forEach(t => t.addEventListener('click', () => {
+        activateTab(t.getAttribute('data-drv-tab'));
+      }));
+
+      // Trip dataset for switching active trip from "Minhas viagens"
+      const tripsData = {
+        'VG-1912-01': {
+          code: 'VG-1912-01 · L-104',
+          route: 'Barra Funda → Jaguaré',
+          meta: 'BioFarma Labs Ltda · Turno Manhã',
+          time: '05:40 → 06:35',
+          vehicle: 'VGN-4821 · 42/46',
+          status: 'Em andamento',
+          badgeClass: 'inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-info-container text-on-info-container',
+          itineraryTitle: 'Itinerário da linha L-104',
+          stops: [
+            { name: '1. Terminal Barra Funda', desc: 'Embarque concluído (22 pass.)', time: '05:41', descClass: 'text-light-on-surface-variant', timeClass: 'text-on-success-container' },
+            { name: '2. Av. Pompeia, 840', desc: 'Embarque concluído (11 pass.)', time: '05:56', descClass: 'text-light-on-surface-variant', timeClass: 'text-on-success-container' },
+            { name: '3. Marginal Tietê · Ponte Remédios', desc: 'Embarque concluído (9 pass.)', time: '06:14', descClass: 'text-light-on-surface-variant', timeClass: 'text-on-success-container' },
+            { name: '4. BioFarma Unidade Jaguaré', desc: 'Destino final previsto', time: '06:35', descClass: 'text-on-info-container', timeClass: 'text-light-on-surface' }
+          ]
+        },
+        'VG-1912-02': {
+          code: 'VG-1912-02 · L-104',
+          route: 'Jaguaré → Barra Funda',
+          meta: 'BioFarma Labs Ltda · Turno Tarde',
+          time: '13:20 → 14:25',
+          vehicle: 'VGN-4821 · 38/46',
+          status: 'Confirmada',
+          badgeClass: 'inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant',
+          itineraryTitle: 'Itinerário da linha L-104 (Volta)',
+          stops: [
+            { name: '1. BioFarma Unidade Jaguaré', desc: 'Ponto inicial · Embarque previsto (38 pass.)', time: '13:20', descClass: 'text-on-info-container', timeClass: 'text-light-on-surface' },
+            { name: '2. Marginal Tietê · Ponte Remédios', desc: 'Desembarque parcial previsto', time: '13:45', descClass: 'text-light-on-surface-variant', timeClass: 'text-light-on-surface' },
+            { name: '3. Av. Pompeia, 840', desc: 'Desembarque parcial previsto', time: '14:05', descClass: 'text-light-on-surface-variant', timeClass: 'text-light-on-surface' },
+            { name: '4. Terminal Barra Funda', desc: 'Destino final previsto', time: '14:25', descClass: 'text-light-on-surface-variant', timeClass: 'text-light-on-surface' }
+          ]
+        },
+        'VG-1912-03': {
+          code: 'VG-1912-03 · L-104',
+          route: 'Jaguaré → Barra Funda',
+          meta: 'BioFarma Labs Ltda · Turno Noite',
+          time: '17:30 → 18:30',
+          vehicle: 'VGN-4821 · 44/46',
+          status: 'Programada',
+          badgeClass: 'inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant',
+          itineraryTitle: 'Itinerário da linha L-104 (Volta)',
+          stops: [
+            { name: '1. BioFarma Unidade Jaguaré', desc: 'Ponto inicial · Embarque previsto (44 pass.)', time: '17:30', descClass: 'text-on-info-container', timeClass: 'text-light-on-surface' },
+            { name: '2. Marginal Tietê · Ponte Remédios', desc: 'Desembarque parcial previsto', time: '17:52', descClass: 'text-light-on-surface-variant', timeClass: 'text-light-on-surface' },
+            { name: '3. Av. Pompeia, 840', desc: 'Desembarque parcial previsto', time: '18:12', descClass: 'text-light-on-surface-variant', timeClass: 'text-light-on-surface' },
+            { name: '4. Terminal Barra Funda', desc: 'Destino final previsto', time: '18:30', descClass: 'text-light-on-surface-variant', timeClass: 'text-light-on-surface' }
+          ]
+        }
+      };
+
+      // Toggle Trip Completion State
+      let completed = false;
+      const actionBtn = document.getElementById('primary-trip-action-btn');
+      const actionLabel = document.getElementById('primary-trip-action-label');
+      const stateBadge = document.getElementById('trip-state-badge');
+      const stateLabel = document.getElementById('trip-state-label');
+
+      actionBtn.addEventListener('click', () => {
+        completed = !completed;
+        if (completed) {
+          actionLabel.textContent = 'Viagem concluída · Iniciar próxima';
+          stateLabel.textContent = 'Concluída';
+          stateBadge.className = 'inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container';
+        } else {
+          actionLabel.textContent = 'Concluir viagem (veículo parado)';
+          stateLabel.textContent = 'Em andamento';
+          stateBadge.className = 'inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-info-container text-on-info-container';
+        }
+      });
+
+      // Switch active trip when tapping a card in "Minhas viagens"
+      const tripCards = document.querySelectorAll('.drv-trip-card');
+      tripCards.forEach(card => {
+        card.addEventListener('click', () => {
+          const tripId = card.getAttribute('data-trip-id');
+          const trip = tripsData[tripId];
+          if (!trip) return;
+
+          document.getElementById('active-trip-code').textContent = trip.code;
+          document.getElementById('active-trip-route').textContent = trip.route;
+          document.getElementById('active-trip-meta').textContent = trip.meta;
+          document.getElementById('active-trip-time').textContent = trip.time;
+          document.getElementById('active-trip-vehicle').textContent = trip.vehicle;
+          document.getElementById('active-itinerary-title').textContent = trip.itineraryTitle;
+          document.getElementById('active-itinerary-count').textContent = trip.stops.length + ' paradas';
+
+          completed = false;
+          actionLabel.textContent = 'Concluir viagem (veículo parado)';
+          stateLabel.textContent = trip.status;
+          stateBadge.className = trip.badgeClass;
+
+          const listEl = document.getElementById('active-itinerary-list');
+          listEl.innerHTML = trip.stops.map(s => (
+            '<li class="flex items-center justify-between gap-gutter-sm">' +
+              '<div class="flex flex-col">' +
+                '<span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">' + s.name + '</span>' +
+                '<span class="font-body text-body-sm ' + s.descClass + '" data-design-text-token="body-sm">' + s.desc + '</span>' +
+              '</div>' +
+              '<span class="font-mono text-mono-sm ' + s.timeClass + ' tabular-nums" data-design-text-token="mono-sm">' + s.time + '</span>' +
+            '</li>'
+          )).join('');
+
+          tripCards.forEach(c => {
+            const isSelected = c === card;
+            c.classList.toggle('border-2', isSelected);
+            c.classList.toggle('border-light-primary', isSelected);
+            c.classList.toggle('border', !isSelected);
+            c.classList.toggle('border-light-outline-variant', !isSelected);
+          });
+
+          activateTab('atual');
+        });
+      });
+
+      // Check-in toggle
+      document.querySelectorAll('.checkin-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const isDone = btn.textContent.trim() === 'Embarcou';
+          if (isDone) {
+            btn.textContent = 'Confirmar';
+            btn.className = 'checkin-btn min-h-[40px] px-gutter-md py-1.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md';
+          } else {
+            btn.textContent = 'Embarcou';
+            btn.className = 'checkin-btn min-h-[40px] px-gutter-md py-1.5 rounded bg-success-container text-on-success-container font-label text-label-md';
+          }
+        });
+      });
+
+      // Event Modal
+      const modal = document.getElementById('drv-event-modal');
+      document.getElementById('open-event-modal-btn').addEventListener('click', () => { modal.classList.remove('hidden'); modal.classList.add('flex'); });
+      ['close-event-modal-btn', 'drv-event-backdrop'].forEach(id => {
+        document.getElementById(id).addEventListener('click', () => { modal.classList.add('hidden'); modal.classList.remove('flex'); });
+      });
+      document.getElementById('drv-event-form').addEventListener('submit', e => { e.preventDefault(); modal.classList.add('hidden'); modal.classList.remove('flex'); });
+    })();
+  </script>
+
+
+</body></html>

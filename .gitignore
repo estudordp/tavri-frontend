@@ -1,0 +1,24 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Build / Angular
+/dist
+/.angular
+/out-tsc
+/coverage
+
+# Temporary verification artifacts
+/.chrome-*
+/tmp-*
+*.log
+
+# Environment / editor
+.env
+.env.local
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

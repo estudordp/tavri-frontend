@@ -1,0 +1,1262 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motoristas e Escalas — TAVRI Corporativo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FBB040',
+        'on-accent': '#2F3C4F',
+        'success': '#16A34A',
+        'on-success': '#FFFFFF',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#15803D',
+        'warning': '#FBB040',
+        'on-warning': '#2F3C4F',
+        'warning-container': '#FEF6E6',
+        'on-warning-container': '#9A5B00',
+        'info': '#506F86',
+        'on-info': '#FFFFFF',
+        'info-container': '#EEF3F7',
+        'on-info-container': '#2F3C4F',
+        'light-primary': '#2F3C4F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#F8FAFC',
+        'light-on-primary-container': '#2F3C4F',
+        'light-secondary': '#506F86',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EEF2F6',
+        'light-on-secondary-container': '#2F3C4F',
+        'light-tertiary': '#506F86',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FEF6E6',
+        'light-on-tertiary-container': '#2F3C4F',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEF2F2',
+        'light-on-error-container': '#B91C1C',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#1E293B',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#F1F5F9',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-surface-container-highest': '#CBD5E1',
+        'light-on-surface': '#1E293B',
+        'light-surface-variant': '#EEF2F6',
+        'light-on-surface-variant': '#506F86',
+        'light-outline': '#94A3B8',
+        'light-outline-variant': '#E2E8F0',
+        'light-inverse-surface': '#2F3C4F',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#FBB040',
+        'dark-primary': '#F8FAFC',
+        'dark-on-primary': '#2F3C4F',
+        'dark-primary-container': '#1E293B',
+        'dark-on-primary-container': '#F8FAFC',
+        'dark-secondary': '#94B0C4',
+        'dark-on-secondary': '#16202C',
+        'dark-secondary-container': '#2F3C4F',
+        'dark-on-secondary-container': '#F1F5F9',
+        'dark-tertiary': '#FBB040',
+        'dark-on-tertiary': '#2F3C4F',
+        'dark-tertiary-container': '#2F3C4F',
+        'dark-on-tertiary-container': '#FEF6E6',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#16202C',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#16202C',
+        'dark-surface-dim': '#16202C',
+        'dark-surface-bright': '#2F3C4F',
+        'dark-surface-container-lowest': '#16202C',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#2F3C4F',
+        'dark-surface-container-high': '#3E4F66',
+        'dark-surface-container-highest': '#506F86',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#2F3C4F',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#2F3C4F',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#2F3C4F',
+        'dark-inverse-primary': '#2F3C4F',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '10px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['15px', { lineHeight: '20px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .sidebar-collapsed { width: 72px !important; }
+    .sidebar-collapsed .sidebar-label,
+    .sidebar-collapsed .sidebar-chevron,
+    .sidebar-collapsed .sidebar-submenu,
+    .sidebar-collapsed .sidebar-section-label,
+    .sidebar-collapsed .sidebar-tenant-meta { display: none !important; }
+    .sidebar-collapsed .sidebar-item { justify-content: center; padding-left: 0; padding-right: 0; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex w-full" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="sidebar-backdrop" class="fixed inset-0 bg-light-primary/30 z-30 lg:hidden hidden" aria-hidden="true"></div>
+
+    <!-- Sidebar Lateral Recolhível (App Shell) -->
+    <aside id="app-sidebar" aria-label="Navegação principal" class="fixed lg:static inset-y-0 left-0 z-40 w-[248px] shrink-0 min-h-[1024px] bg-light-primary text-light-on-primary flex flex-col justify-between border-r border-light-secondary/40 transition-transform duration-surface-enter ease-surface-enter -translate-x-full lg:translate-x-0" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col">
+        <!-- Brand Header -->
+        <div class="h-16 px-gutter-lg flex items-center justify-between border-b border-light-secondary/40">
+          <a href="../visao-geral-executivo/VisaoGeralExecutivo.html" class="flex items-center gap-gutter-md min-w-0">
+            <div class="w-8 h-8 rounded bg-accent text-on-accent flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">directions_bus</span>
+            </div>
+            <div class="sidebar-label flex flex-col min-w-0">
+              <span class="font-headline text-headline-sm text-light-on-primary leading-tight" data-design-text-token="headline-sm">TAVRI</span>
+            </div>
+          </a>
+          <button id="collapse-sidebar-btn" type="button" aria-label="Recolher menu lateral" class="hidden lg:inline-flex items-center justify-center w-7 h-7 rounded border border-light-secondary/60 bg-light-secondary/30 text-light-on-primary hover:bg-light-secondary transition-colors duration-state-change">
+            <span id="collapse-icon" class="material-symbols-outlined text-[16px]">code</span>
+          </button>
+        </div>
+
+        <!-- 11 Navigation Groups -->
+        <nav class="p-gutter-md flex flex-col gap-gutter-xs overflow-y-auto">
+          <!-- 1. Visão geral -->
+          <a href="../visao-geral-executivo/VisaoGeralExecutivo.html" class="sidebar-item flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">pie_chart</span>
+            <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Visão geral</span>
+          </a>
+
+          <!-- 2. Notificações -->
+          <a href="#" class="sidebar-item flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">notifications</span>
+              <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Notificações</span>
+            </span>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="sidebar-label inline-flex items-center justify-center min-w-6 h-6 px-gutter-sm rounded-full bg-accent text-on-accent">
+              <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">4</span>
+            </span>
+          </a>
+
+          <!-- 3. Comercial -->
+          <div class="flex flex-col">
+            <button type="button" data-submenu-toggle="submenu-comercial" aria-expanded="false" class="sidebar-item w-full flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">business_center</span>
+                <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Comercial</span>
+              </span>
+              <span class="sidebar-chevron material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="submenu-comercial" class="sidebar-submenu hidden pl-9 pr-gutter-sm py-gutter-xs flex flex-col gap-gutter-xs">
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">CRM</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Empresas</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Oportunidades</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Propostas</a>
+            </div>
+          </div>
+
+          <!-- 4. Contratos -->
+          <a href="#" class="sidebar-item flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">description</span>
+            <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Contratos</span>
+          </a>
+
+          <div class="my-gutter-xs border-t border-light-secondary/40"></div>
+          <span class="sidebar-section-label px-gutter-md pt-gutter-xs pb-gutter-xs font-label text-label-sm text-light-on-primary/75 uppercase tracking-wider" data-design-text-token="label-sm">Operação</span>
+
+          <!-- 5. Operações -->
+          <div class="flex flex-col">
+            <button type="button" data-submenu-toggle="submenu-operacoes" aria-expanded="false" class="sidebar-item w-full flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">route</span>
+                <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Operações</span>
+              </span>
+              <span class="sidebar-chevron material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="submenu-operacoes" class="sidebar-submenu hidden pl-9 pr-gutter-sm py-gutter-xs flex flex-col gap-gutter-xs">
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Painel operacional</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Passageiros</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Linhas e itinerários</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Programação</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Viagens</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Ocorrências</a>
+            </div>
+          </div>
+
+          <!-- 6. Frota -->
+          <div class="flex flex-col">
+            <button type="button" data-submenu-toggle="submenu-frota" aria-expanded="false" class="sidebar-item w-full flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">airport_shuttle</span>
+                <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Frota</span>
+              </span>
+              <span class="sidebar-chevron material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="submenu-frota" class="sidebar-submenu hidden pl-9 pr-gutter-sm py-gutter-xs flex flex-col gap-gutter-xs">
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Veículos</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Manutenções</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Documentos</a>
+            </div>
+          </div>
+
+          <!-- 7. Pessoas (Submenu aberto, Motoristas ativo) -->
+          <div class="flex flex-col">
+            <button type="button" data-submenu-toggle="submenu-pessoas" aria-expanded="true" class="sidebar-item w-full flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-[18px] text-accent shrink-0" aria-hidden="true">group</span>
+                <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Pessoas</span>
+              </span>
+              <span class="sidebar-chevron material-symbols-outlined text-[18px]" aria-hidden="true">expand_less</span>
+            </button>
+            <div id="submenu-pessoas" class="sidebar-submenu pl-9 pr-gutter-sm py-gutter-xs flex flex-col gap-gutter-xs">
+              <a href="#" aria-current="page" class="py-1 px-gutter-sm rounded bg-light-secondary-container font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Motoristas</a>
+              <button type="button" id="sidebar-escalas-link" class="text-left py-1 px-gutter-sm rounded font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Escalas</button>
+              <a href="../gestao-usuarios-permissoes/GestaoUsuariosPermissoes.html" class="py-1 px-gutter-sm rounded font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Usuários e permissões</a>
+            </div>
+          </div>
+
+          <!-- 8. Financeiro -->
+          <div class="flex flex-col">
+            <button type="button" data-submenu-toggle="submenu-financeiro" aria-expanded="false" class="sidebar-item w-full flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">payments</span>
+                <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Financeiro</span>
+              </span>
+              <span class="sidebar-chevron material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="submenu-financeiro" class="sidebar-submenu hidden pl-9 pr-gutter-sm py-gutter-xs flex flex-col gap-gutter-xs">
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Visão financeira</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Medições</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Contas a receber</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Contas a pagar</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Despesas</a>
+            </div>
+          </div>
+
+          <div class="my-gutter-xs border-t border-light-secondary/40"></div>
+          <span class="sidebar-section-label px-gutter-md pt-gutter-xs pb-gutter-xs font-label text-label-sm text-light-on-primary/75 uppercase tracking-wider" data-design-text-token="label-sm">Gestão</span>
+
+          <!-- 9. Relatórios -->
+          <a href="#" class="sidebar-item flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">bar_chart</span>
+            <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Relatórios</span>
+          </a>
+
+          <!-- 10. Documentos -->
+          <a href="#" class="sidebar-item flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">folder_open</span>
+            <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Documentos</span>
+          </a>
+
+          <!-- 11. Configurações -->
+          <a href="../configuracoes-sistema/ConfiguracoesSistema.html" class="sidebar-item flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">settings</span>
+            <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Configurações</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Workspace / Tenant Switcher Footer -->
+      <div class="p-gutter-md border-t border-light-secondary/40">
+        <button type="button" class="sidebar-item w-full flex items-center justify-between gap-gutter-sm px-gutter-sm py-gutter-xs rounded hover:bg-light-secondary/40 transition-colors duration-state-change">
+          <span class="flex items-center gap-gutter-sm min-w-0">
+            <span class="w-7 h-7 rounded bg-accent text-on-accent flex items-center justify-center shrink-0">
+              <span class="font-label text-label-md text-on-accent" data-design-text-token="label-md">T</span>
+            </span>
+            <span class="sidebar-tenant-meta flex flex-col items-start min-w-0">
+              <span class="font-label text-label-md text-light-on-primary leading-tight" data-design-text-token="label-md">TAVRI Transportes</span>
+              <span class="font-body text-body-sm text-light-on-primary/70 leading-tight" data-design-text-token="body-sm">Plano Enterprise</span>
+            </span>
+          </span>
+          <span class="sidebar-chevron material-symbols-outlined text-[16px] text-light-on-primary/70" aria-hidden="true">unfold_more</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Column -->
+    <div class="flex-1 min-w-0 flex flex-col bg-light-surface-container-low">
+
+      <!-- Global Header (Identical to Shell) -->
+      <header class="sticky top-0 z-20 h-16 bg-light-surface border-b border-light-outline-variant px-gutter-lg lg:px-gutter-xl flex items-center justify-between gap-gutter-lg">
+        <!-- Left: Mobile Menu + Global Search with Shortcut Badge -->
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <button id="mobile-menu-btn" type="button" aria-label="Abrir menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface-variant hover:bg-light-secondary-container">
+            <span class="material-symbols-outlined text-[20px]">menu</span>
+          </button>
+
+          <div class="hidden sm:flex relative items-center w-64 md:w-80">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" aria-label="Busca global" placeholder="Buscar contrato, linha ou placa..." class="w-full pl-9 pr-14 py-1.5 rounded bg-light-surface border border-light-outline-variant text-body-sm font-body text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            <span class="absolute right-2 px-1.5 py-0.5 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant pointer-events-none" data-design-text-token="mono-sm">⌘ F</span>
+          </div>
+        </div>
+
+        <!-- Right: Branch Selector, Help, Notifications, User -->
+        <div class="flex items-center gap-gutter-sm lg:gap-gutter-md">
+          <div class="hidden md:flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">location_on</span>
+            <select aria-label="Selecionar filial" class="rounded bg-light-surface border border-light-outline-variant py-1.5 pl-gutter-sm pr-7 font-label text-label-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="all">Todas as filiais (3)</option>
+              <option value="sp">Filial SP Capital</option>
+              <option value="campinas">Filial Campinas</option>
+              <option value="abc">Filial ABC Paulista</option>
+            </select>
+          </div>
+
+          <button type="button" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-1.5 rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-secondary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">help</span>
+            <span class="font-label text-label-md" data-design-text-token="label-md">Central de ajuda</span>
+          </button>
+
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Abrir notificações" class="relative inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface-variant hover:bg-light-secondary-container hover:text-light-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">notifications</span>
+            <!-- COMPONENT: badge-dot -->
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Notificações não lidas" class="absolute top-2 right-2 w-2 h-2 rounded-full bg-light-primary"></span>
+          </button>
+
+          <button type="button" class="flex items-center gap-gutter-sm pl-gutter-xs pr-gutter-xs py-1 rounded hover:bg-light-secondary-container transition-colors duration-state-change">
+            <div class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span class="font-label text-label-md" data-design-text-token="label-md">RM</span>
+            </div>
+            <span class="hidden xl:inline font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Ricardo M.</span>
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content Area -->
+      <main class="flex-1 p-gutter-lg lg:p-page-margin pb-24 max-w-[1440px] w-full mx-auto flex flex-col gap-gutter-xl">
+
+        <!-- Breadcrumb + Page Title -->
+        <section class="flex flex-col gap-gutter-md">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">TAVRI</span>
+            <span class="material-symbols-outlined text-[14px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Pessoas</span>
+            <span class="material-symbols-outlined text-[14px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Motoristas e escalas</span>
+          </nav>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Motoristas e escalas</h1>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Cadastro de condutores, validade de CNH e cursos obrigatórios, disponibilidade e grade semanal de turnos.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <!-- COMPONENT: button-secondary -->
+              <button id="go-schedule-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-surface text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_month</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Grade de escalas</span>
+              </button>
+              <!-- COMPONENT: button-with-icon -->
+              <button id="open-driver-modal-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person_add</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Novo motorista</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Summary KPI Row (3 Cards) -->
+        <section aria-label="Indicadores de motoristas e escalas" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="h-full p-gutter-lg rounded-md bg-light-surface border border-light-outline-variant flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Motoristas ativos</span>
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">badge</span>
+            </div>
+            <div class="flex items-baseline gap-gutter-sm">
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">42</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">34 em operação · 8 disponíveis</span>
+            </div>
+          </article>
+
+          <article class="h-full p-gutter-lg rounded-md bg-light-surface border border-light-outline-variant flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Documentação a vencer</span>
+              <span class="material-symbols-outlined text-[18px] text-warning" aria-hidden="true">assignment_late</span>
+            </div>
+            <div class="flex items-baseline gap-gutter-sm">
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">3</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">CNH ou curso nos próximos 30 dias</span>
+            </div>
+          </article>
+
+          <article class="h-full p-gutter-lg rounded-md bg-light-surface border border-light-outline-variant flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Conflitos de escala</span>
+              <span class="material-symbols-outlined text-[18px] text-light-error" aria-hidden="true">warning</span>
+            </div>
+            <div class="flex items-baseline gap-gutter-sm">
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">1</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Interjornada pendente em Campinas</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Section Tabs -->
+        <div class="border-b border-light-outline-variant overflow-x-auto">
+          <div role="tablist" aria-label="Visões de motoristas e escalas" class="flex items-center gap-gutter-lg min-w-max">
+            <button type="button" role="tab" aria-selected="true" data-tab-target="panel-motoristas" class="driver-tab pb-gutter-md border-b-2 border-light-primary font-label text-label-lg text-light-on-surface whitespace-nowrap">
+              <span data-design-text-token="label-lg">Lista de motoristas</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-tab-target="panel-escalas" class="driver-tab pb-gutter-md border-b-2 border-transparent font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface whitespace-nowrap">
+              <span data-design-text-token="label-lg">Grade de escalas</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-tab-target="panel-documentos" class="driver-tab pb-gutter-md border-b-2 border-transparent font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface whitespace-nowrap">
+              <span data-design-text-token="label-lg">Disponibilidade e documentos</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- TAB 1: Lista de Motoristas (Active on load) -->
+        <section id="panel-motoristas" role="tabpanel" class="driver-panel flex flex-col gap-gutter-lg">
+
+          <!-- Filters Bar -->
+          <div class="p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md flex-1">
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+                <input id="driver-search" type="search" aria-label="Buscar motorista" placeholder="Buscar nome ou CNH..." class="w-full pl-9 pr-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-sm font-body text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+              </div>
+
+              <select id="driver-branch-filter" aria-label="Filtrar por filial" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-sm font-body text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="all">Todas as filiais</option>
+                <option value="SP Capital">Filial SP Capital</option>
+                <option value="Campinas">Filial Campinas</option>
+                <option value="ABC Paulista">Filial ABC Paulista</option>
+              </select>
+
+              <select id="driver-status-filter" aria-label="Filtrar por disponibilidade" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-sm font-body text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="all">Todas as disponibilidades</option>
+                <option value="Em viagem">Em viagem</option>
+                <option value="Disponível">Disponível</option>
+                <option value="Folga programada">Folga programada</option>
+                <option value="Bloqueado">Bloqueado (Doc.)</option>
+              </select>
+
+              <select id="driver-doc-filter" aria-label="Filtrar por validade documental" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-sm font-body text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="all">Toda a documentação</option>
+                <option value="Em dia">Documentação em dia</option>
+                <option value="A vencer">A vencer (30 dias)</option>
+                <option value="Vencida">Vencida</option>
+              </select>
+            </div>
+
+            <button id="clear-driver-filters" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-secondary-container transition-colors duration-state-change shrink-0">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">filter_alt_off</span>
+              <span class="font-label text-label-md" data-design-text-token="label-md">Limpar filtros</span>
+            </button>
+          </div>
+
+          <!-- Drivers Table -->
+          <div class="w-full overflow-x-auto">
+            <!-- COMPONENT: table-standard -->
+            <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Motorista</span></th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Filial</span></th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">CNH / Validade</span></th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Curso Res. 789</span></th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Disponibilidade</span></th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant text-right"><span data-design-text-token="label-md">Ações</span></th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                  <!-- Row 1 -->
+                  <tr class="driver-row hover:bg-light-surface-container-low transition-colors duration-state-change" data-name="joao carlos silva 04829173651" data-branch="SP Capital" data-status="Em viagem" data-doc="Em dia">
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex items-center gap-gutter-md">
+                        <div class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                          <span class="font-label text-label-sm" data-design-text-token="label-sm">JS</span>
+                        </div>
+                        <div class="flex flex-col min-w-0">
+                          <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">João Carlos Silva</span>
+                          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Cat. D · CNH 04829173651</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">SP Capital</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">14/08/2027</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-success-container text-on-success-container whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Em dia</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex flex-col gap-gutter-xs items-start">
+                        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-info-container text-on-info-container whitespace-nowrap">
+                          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">directions_bus</span>
+                          <span class="font-label text-label-sm" data-design-text-token="label-sm">Em viagem</span>
+                        </span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Linha L-104 · BioFarma</span>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md text-right">
+                      <button type="button" class="view-driver-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-secondary-container font-label text-label-md" data-driver="João Carlos Silva" data-cnh="Cat. D · 04829173651" data-branch="SP Capital" data-validade="14/08/2027" data-status="Em viagem">
+                        <span data-design-text-token="label-md">Detalhes</span>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <!-- Row 2 -->
+                  <tr class="driver-row hover:bg-light-surface-container-low transition-colors duration-state-change" data-name="marcos antonio oliveira 05918274620" data-branch="Campinas" data-status="Disponível" data-doc="A vencer">
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex items-center gap-gutter-md">
+                        <div class="w-8 h-8 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface flex items-center justify-center shrink-0">
+                          <span class="font-label text-label-sm" data-design-text-token="label-sm">MO</span>
+                        </div>
+                        <div class="flex flex-col min-w-0">
+                          <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Marcos Antônio Oliveira</span>
+                          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Cat. E · CNH 05918274620</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Campinas</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex flex-col gap-gutter-xs items-start">
+                        <span class="font-mono text-mono-sm text-on-warning-container tabular-nums" data-design-text-token="mono-sm">02/01/2027</span>
+                        <span class="font-body text-body-sm text-on-warning-container" data-design-text-token="body-sm">Vence em 14 dias</span>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-success-container text-on-success-container whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Em dia</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-success-container text-on-success-container whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Disponível</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md text-right">
+                      <button type="button" class="view-driver-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-secondary-container font-label text-label-md" data-driver="Marcos Antônio Oliveira" data-cnh="Cat. E · 05918274620" data-branch="Campinas" data-validade="02/01/2027" data-status="Disponível">
+                        <span data-design-text-token="label-md">Detalhes</span>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <!-- Row 3 -->
+                  <tr class="driver-row hover:bg-light-surface-container-low transition-colors duration-state-change" data-name="rogerio nascimento 03748192014" data-branch="ABC Paulista" data-status="Em viagem" data-doc="A vencer">
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex items-center gap-gutter-md">
+                        <div class="w-8 h-8 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface flex items-center justify-center shrink-0">
+                          <span class="font-label text-label-sm" data-design-text-token="label-sm">RN</span>
+                        </div>
+                        <div class="flex flex-col min-w-0">
+                          <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Rogério Nascimento</span>
+                          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Cat. D · CNH 03748192014</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">ABC Paulista</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">22/11/2027</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-warning-container text-on-warning-container whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">schedule</span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Vence em 21 dias</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex flex-col gap-gutter-xs items-start">
+                        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-info-container text-on-info-container whitespace-nowrap">
+                          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">directions_bus</span>
+                          <span class="font-label text-label-sm" data-design-text-token="label-sm">Em viagem</span>
+                        </span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Linha L-208 · Metalúrgica Sul</span>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md text-right">
+                      <button type="button" class="view-driver-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-secondary-container font-label text-label-md" data-driver="Rogério Nascimento" data-cnh="Cat. D · 03748192014" data-branch="ABC Paulista" data-validade="22/11/2027" data-status="Em viagem">
+                        <span data-design-text-token="label-md">Detalhes</span>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <!-- Row 4 -->
+                  <tr class="driver-row hover:bg-light-surface-container-low transition-colors duration-state-change" data-name="anderson pereira costa 06192837455" data-branch="SP Capital" data-status="Disponível" data-doc="Em dia">
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex items-center gap-gutter-md">
+                        <div class="w-8 h-8 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface flex items-center justify-center shrink-0">
+                          <span class="font-label text-label-sm" data-design-text-token="label-sm">AC</span>
+                        </div>
+                        <div class="flex flex-col min-w-0">
+                          <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Anderson Pereira Costa</span>
+                          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Cat. D · CNH 06192837455</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">SP Capital</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">19/05/2028</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-success-container text-on-success-container whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Em dia</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-success-container text-on-success-container whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Disponível</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md text-right">
+                      <button type="button" class="view-driver-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-secondary-container font-label text-label-md" data-driver="Anderson Pereira Costa" data-cnh="Cat. D · 06192837455" data-branch="SP Capital" data-validade="19/05/2028" data-status="Disponível">
+                        <span data-design-text-token="label-md">Detalhes</span>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <!-- Row 5 -->
+                  <tr class="driver-row hover:bg-light-surface-container-low transition-colors duration-state-change" data-name="claudio roberto souza 02938475611" data-branch="Campinas" data-status="Bloqueado" data-doc="Vencida">
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex items-center gap-gutter-md">
+                        <div class="w-8 h-8 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface flex items-center justify-center shrink-0">
+                          <span class="font-label text-label-sm" data-design-text-token="label-sm">CS</span>
+                        </div>
+                        <div class="flex flex-col min-w-0">
+                          <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Cláudio Roberto Souza</span>
+                          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Cat. E · CNH 02938475611</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Campinas</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex flex-col gap-gutter-xs items-start">
+                        <span class="font-mono text-mono-sm text-light-on-error-container tabular-nums" data-design-text-token="mono-sm">10/12/2026</span>
+                        <span class="font-body text-body-sm text-light-on-error-container" data-design-text-token="body-sm">Vencida há 8 dias</span>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-success-container text-on-success-container whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Em dia</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-error-container text-light-on-error-container whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">block</span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Bloqueado (Doc.)</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md text-right">
+                      <button type="button" class="view-driver-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-secondary-container font-label text-label-md" data-driver="Cláudio Roberto Souza" data-cnh="Cat. E · 02938475611" data-branch="Campinas" data-validade="10/12/2026" data-status="Bloqueado">
+                        <span data-design-text-token="label-md">Detalhes</span>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <!-- Row 6 -->
+                  <tr class="driver-row hover:bg-light-surface-container-low transition-colors duration-state-change" data-name="valdir mendes junior 07482910344" data-branch="ABC Paulista" data-status="Folga programada" data-doc="Em dia">
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex items-center gap-gutter-md">
+                        <div class="w-8 h-8 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface flex items-center justify-center shrink-0">
+                          <span class="font-label text-label-sm" data-design-text-token="label-sm">VJ</span>
+                        </div>
+                        <div class="flex flex-col min-w-0">
+                          <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Valdir Mendes Júnior</span>
+                          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Cat. D · CNH 07482910344</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">ABC Paulista</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">09/03/2028</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-success-container text-on-success-container whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Em dia</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-secondary-container text-light-on-surface whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">event_busy</span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Folga programada</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md text-right">
+                      <button type="button" class="view-driver-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-secondary-container font-label text-label-md" data-driver="Valdir Mendes Júnior" data-cnh="Cat. D · 07482910344" data-branch="ABC Paulista" data-validade="09/03/2028" data-status="Folga programada">
+                        <span data-design-text-token="label-md">Detalhes</span>
+                      </button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div id="drivers-empty-state" hidden class="p-section flex flex-col items-center justify-center text-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[32px] text-light-on-surface-variant" aria-hidden="true">person_search</span>
+                <p class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Nenhum motorista encontrado</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Limpe os filtros para visualizar todos os condutores cadastrados.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pagination Footer -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <span id="drivers-count-label" class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Exibindo 6 de 6 registros filtrados (42 motoristas no total)</span>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" disabled class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface text-light-outline cursor-not-allowed font-label text-label-md">
+                <span data-design-text-token="label-md">Anterior</span>
+              </button>
+              <button type="button" aria-current="page" class="inline-flex items-center justify-center w-8 h-8 rounded bg-light-primary text-light-on-primary font-mono text-mono-sm tabular-nums">
+                <span data-design-text-token="mono-sm">1</span>
+              </button>
+              <button type="button" class="inline-flex items-center justify-center w-8 h-8 rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-secondary-container font-mono text-mono-sm tabular-nums">
+                <span data-design-text-token="mono-sm">2</span>
+              </button>
+              <button type="button" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-secondary-container font-label text-label-md">
+                <span data-design-text-token="label-md">Próxima</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 2: Grade Semanal de Escalas (Hidden on load) -->
+        <section id="panel-escalas" role="tabpanel" hidden class="driver-panel flex flex-col gap-gutter-lg">
+          <!-- Conflict Alert Banner -->
+          <div class="p-gutter-lg rounded-md bg-warning-container border border-light-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-[20px] text-on-warning-container shrink-0" aria-hidden="true">warning</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-on-warning-container" data-design-text-token="label-lg">Conflito de interjornada detectado (1)</span>
+                <p class="font-body text-body-sm text-on-warning-container" data-design-text-token="body-sm">Marcos Antônio Oliveira encerra viagem às 23:10 em 18/12/2026 e está escalado para as 05:30 em 19/12/2026 (descanso inferior a 11h).</p>
+              </div>
+            </div>
+            <button id="resolve-conflict-btn" type="button" class="px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant font-label text-label-md text-light-on-surface hover:bg-light-surface-container-low shrink-0">
+              <span data-design-text-token="label-md">Substituir condutor</span>
+            </button>
+          </div>
+
+          <!-- Week Toolbar -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" aria-label="Semana anterior" class="w-8 h-8 rounded border border-light-outline-variant bg-light-surface flex items-center justify-center hover:bg-light-secondary-container">
+                <span class="material-symbols-outlined text-[18px]">chevron_left</span>
+              </button>
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">14/12/2026 – 20/12/2026</span>
+              <button type="button" aria-label="Próxima semana" class="w-8 h-8 rounded border border-light-outline-variant bg-light-surface flex items-center justify-center hover:bg-light-secondary-container">
+                <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+              </button>
+            </div>
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center gap-gutter-xs font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                <span class="w-2.5 h-2.5 rounded-full bg-light-primary"></span> Turno regular
+              </span>
+              <span class="inline-flex items-center gap-gutter-xs font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                <span class="w-2.5 h-2.5 rounded-full bg-warning"></span> Conflito
+              </span>
+            </div>
+          </div>
+
+          <!-- Weekly Schedule Grid -->
+          <div class="w-full overflow-x-auto">
+            <div class="w-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-gutter-md py-gutter-md font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Motorista</span></th>
+                    <th scope="col" class="px-gutter-md py-gutter-md font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Seg 14</span></th>
+                    <th scope="col" class="px-gutter-md py-gutter-md font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Ter 15</span></th>
+                    <th scope="col" class="px-gutter-md py-gutter-md font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Qua 16</span></th>
+                    <th scope="col" class="px-gutter-md py-gutter-md font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Qui 17</span></th>
+                    <th scope="col" class="px-gutter-md py-gutter-md font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Sex 18</span></th>
+                    <th scope="col" class="px-gutter-md py-gutter-md font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Sáb 19</span></th>
+                    <th scope="col" class="px-gutter-md py-gutter-md font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Dom 20</span></th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                  <tr>
+                    <td class="px-gutter-md py-gutter-md">
+                      <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">João Carlos Silva</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-md"><span class="block px-gutter-sm py-1 rounded bg-light-secondary-container font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">05:30–13:30</span></td>
+                    <td class="px-gutter-md py-gutter-md"><span class="block px-gutter-sm py-1 rounded bg-light-secondary-container font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">05:30–13:30</span></td>
+                    <td class="px-gutter-md py-gutter-md"><span class="block px-gutter-sm py-1 rounded bg-light-secondary-container font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">05:30–13:30</span></td>
+                    <td class="px-gutter-md py-gutter-md"><span class="block px-gutter-sm py-1 rounded bg-light-secondary-container font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">05:30–13:30</span></td>
+                    <td class="px-gutter-md py-gutter-md"><span class="block px-gutter-sm py-1 rounded bg-light-secondary-container font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">05:30–13:30</span></td>
+                    <td class="px-gutter-md py-gutter-md"><span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Folga</span></td>
+                    <td class="px-gutter-md py-gutter-md"><span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Folga</span></td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-md py-gutter-md">
+                      <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Marcos Oliveira</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-md"><span class="block px-gutter-sm py-1 rounded bg-light-secondary-container font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">15:00–23:10</span></td>
+                    <td class="px-gutter-md py-gutter-md"><span class="block px-gutter-sm py-1 rounded bg-light-secondary-container font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">15:00–23:10</span></td>
+                    <td class="px-gutter-md py-gutter-md"><span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Folga</span></td>
+                    <td class="px-gutter-md py-gutter-md"><span class="block px-gutter-sm py-1 rounded bg-light-secondary-container font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">15:00–23:10</span></td>
+                    <td class="px-gutter-md py-gutter-md"><span class="block px-gutter-sm py-1 rounded bg-light-secondary-container font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">15:00–23:10</span></td>
+                    <td class="px-gutter-md py-gutter-md"><span class="block px-gutter-sm py-1 rounded bg-warning-container font-mono text-mono-sm text-on-warning-container tabular-nums" data-design-text-token="mono-sm">05:30–13:30 !</span></td>
+                    <td class="px-gutter-md py-gutter-md"><span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Folga</span></td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-md py-gutter-md">
+                      <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Rogério Nascimento</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-md"><span class="block px-gutter-sm py-1 rounded bg-light-secondary-container font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">14:00–22:00</span></td>
+                    <td class="px-gutter-md py-gutter-md"><span class="block px-gutter-sm py-1 rounded bg-light-secondary-container font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">14:00–22:00</span></td>
+                    <td class="px-gutter-md py-gutter-md"><span class="block px-gutter-sm py-1 rounded bg-light-secondary-container font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">14:00–22:00</span></td>
+                    <td class="px-gutter-md py-gutter-md"><span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Folga</span></td>
+                    <td class="px-gutter-md py-gutter-md"><span class="block px-gutter-sm py-1 rounded bg-light-secondary-container font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">14:00–22:00</span></td>
+                    <td class="px-gutter-md py-gutter-md"><span class="block px-gutter-sm py-1 rounded bg-light-secondary-container font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">14:00–22:00</span></td>
+                    <td class="px-gutter-md py-gutter-md"><span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Folga</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 3: Disponibilidade e Documentos (Hidden on load) -->
+        <section id="panel-documentos" role="tabpanel" hidden class="driver-panel flex flex-col gap-gutter-lg">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <article class="p-gutter-lg rounded-md bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex items-start justify-between gap-gutter-md">
+                <div>
+                  <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Cláudio Roberto Souza</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">CNH Cat. E · Filial Campinas</p>
+                </div>
+                <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-error-container text-light-on-error-container whitespace-nowrap">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">error</span>
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">CNH vencida</span>
+                </span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Vencimento em 10/12/2026. Condutor bloqueado automaticamente para novas escalas até o envio da CNH renovada.</p>
+              <div>
+                <button type="button" class="attach-doc-btn px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface font-label text-label-md text-light-on-surface hover:bg-light-secondary-container">
+                  <span data-design-text-token="label-md">Anexar CNH renovada</span>
+                </button>
+              </div>
+            </article>
+
+            <article class="p-gutter-lg rounded-md bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex items-start justify-between gap-gutter-md">
+                <div>
+                  <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Marcos Antônio Oliveira</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">CNH Cat. E · Filial Campinas</p>
+                </div>
+                <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-warning-container text-on-warning-container whitespace-nowrap">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">schedule</span>
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Vence em 14 dias</span>
+                </span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">CNH vence em 02/01/2027. Exame toxicológico e curso de transporte coletivo válidos até 11/2027.</p>
+              <div>
+                <button type="button" class="attach-doc-btn px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface font-label text-label-md text-light-on-surface hover:bg-light-secondary-container">
+                  <span data-design-text-token="label-md">Atualizar documento</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Driver Detail Drawer -->
+  <div id="driver-detail-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="drawer-driver-name" class="fixed inset-0 z-50 flex justify-end bg-light-primary/40">
+    <div class="w-full max-w-lg min-h-[1024px] bg-light-surface border-l border-light-outline-variant p-gutter-xl flex flex-col justify-between gap-gutter-xl overflow-y-auto" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-start justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 id="drawer-driver-name" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">João Carlos Silva</h2>
+            <span id="drawer-driver-meta" class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Cat. D · 04829173651 · SP Capital</span>
+          </div>
+          <button id="close-drawer-btn" type="button" aria-label="Fechar detalhes" class="w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-secondary-container hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </div>
+
+        <!-- Habilitações e Validades -->
+        <div class="flex flex-col gap-gutter-md">
+          <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Habilitações e validades</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Validade da CNH</span>
+              <span id="drawer-driver-validade" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">14/08/2027</span>
+            </div>
+            <div class="p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Curso Res. 789</span>
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">22/09/2028</span>
+            </div>
+            <div class="p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Exame Toxicológico</span>
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">05/04/2027</span>
+            </div>
+            <div class="p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">ASO Ocupacional</span>
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">18/06/2027</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Histórico recente -->
+        <div class="flex flex-col gap-gutter-md">
+          <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Histórico recente de viagens</h3>
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="p-gutter-md rounded border border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Linha L-104 · BioFarma Labs</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Veículo VN-402 · 42 passageiros</span>
+              </div>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">18/12/2026</span>
+            </div>
+            <div class="p-gutter-md rounded border border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Linha L-104 · BioFarma Labs</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Veículo VN-402 · Concluída no horário</span>
+              </div>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">17/12/2026</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Anexos -->
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Documentos anexados</h3>
+          <div class="flex items-center justify-between p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low">
+            <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">cnh-digital-2026.pdf</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">1,4 MB</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-end gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+        <button id="drawer-attach-btn" type="button" class="px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-90">
+          <span data-design-text-token="label-lg">Anexar documento</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- New Driver Modal -->
+  <div id="driver-modal" hidden role="dialog" aria-modal="true" aria-labelledby="driver-modal-title" class="fixed inset-0 z-50 flex items-center justify-center bg-light-primary/40 p-gutter-lg">
+    <div class="w-full max-w-lg rounded-lg bg-light-surface border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-start justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 id="driver-modal-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Cadastrar novo motorista</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Informe os dados de habilitação e a filial de alocação.</p>
+        </div>
+        <button id="close-driver-modal" type="button" aria-label="Fechar" class="w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-secondary-container">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+
+      <form id="driver-modal-form" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Nome completo *</span>
+          <input type="text" required placeholder="Ex.: Roberto Carlos Almeida" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-md font-body text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+        </label>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Nº Registro CNH *</span>
+            <input type="text" required placeholder="00000000000" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-md font-mono text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Categoria / Validade</span>
+            <input type="text" required placeholder="Cat. D · DD/MM/AAAA" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-md font-mono text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+          </label>
+        </div>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Filial de alocação</span>
+          <select class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-md font-body text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <option>Filial SP Capital</option>
+            <option>Filial Campinas</option>
+            <option>Filial ABC Paulista</option>
+          </select>
+        </label>
+
+        <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+          <button id="cancel-driver-modal" type="button" class="px-gutter-lg py-gutter-sm rounded bg-light-surface border border-light-outline-variant font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">
+            <span data-design-text-token="label-lg">Cancelar</span>
+          </button>
+          <button type="submit" class="px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-90">
+            <span data-design-text-token="label-lg">Salvar motorista</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div id="driver-toast" hidden role="status" class="fixed bottom-6 right-6 z-50 flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-primary text-light-on-primary border border-light-outline-variant">
+    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+    <span id="driver-toast-msg" class="font-label text-label-md" data-design-text-token="label-md">Operação registrada com sucesso.</span>
+  </div>
+
+  <script>
+    (function () {
+      var sidebar = document.getElementById('app-sidebar');
+      var backdrop = document.getElementById('sidebar-backdrop');
+      var mobileBtn = document.getElementById('mobile-menu-btn');
+      var collapseBtn = document.getElementById('collapse-sidebar-btn');
+
+      if (mobileBtn) {
+        mobileBtn.addEventListener('click', function () {
+          sidebar.classList.remove('-translate-x-full');
+          backdrop.classList.remove('hidden');
+        });
+      }
+      if (backdrop) {
+        backdrop.addEventListener('click', function () {
+          sidebar.classList.add('-translate-x-full');
+          backdrop.classList.add('hidden');
+        });
+      }
+      if (collapseBtn) {
+        collapseBtn.addEventListener('click', function () {
+          sidebar.classList.toggle('sidebar-collapsed');
+        });
+      }
+
+      document.querySelectorAll('[data-submenu-toggle]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = document.getElementById(btn.getAttribute('data-submenu-toggle'));
+          if (!target) return;
+          var expanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!expanded));
+          target.classList.toggle('hidden');
+          var chev = btn.querySelector('.sidebar-chevron');
+          if (chev) chev.textContent = expanded ? 'expand_more' : 'expand_less';
+        });
+      });
+
+      // Tabs
+      var tabs = document.querySelectorAll('.driver-tab');
+      var panels = document.querySelectorAll('.driver-panel');
+      function activateTab(targetId) {
+        tabs.forEach(function (t) {
+          var active = t.getAttribute('data-tab-target') === targetId;
+          t.setAttribute('aria-selected', String(active));
+          t.classList.toggle('border-light-primary', active);
+          t.classList.toggle('text-light-on-surface', active);
+          t.classList.toggle('border-transparent', !active);
+          t.classList.toggle('text-light-on-surface-variant', !active);
+        });
+        panels.forEach(function (p) {
+          if (p.id === targetId) p.removeAttribute('hidden');
+          else p.setAttribute('hidden', '');
+        });
+      }
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activateTab(tab.getAttribute('data-tab-target'));
+        });
+      });
+
+      [document.getElementById('go-schedule-btn'), document.getElementById('sidebar-escalas-link')].forEach(function (el) {
+        if (el) el.addEventListener('click', function () { activateTab('panel-escalas'); });
+      });
+
+      // Filters
+      var searchInput = document.getElementById('driver-search');
+      var branchSelect = document.getElementById('driver-branch-filter');
+      var statusSelect = document.getElementById('driver-status-filter');
+      var docSelect = document.getElementById('driver-doc-filter');
+      var clearBtn = document.getElementById('clear-driver-filters');
+      var rows = document.querySelectorAll('.driver-row');
+      var emptyState = document.getElementById('drivers-empty-state');
+      var countLabel = document.getElementById('drivers-count-label');
+
+      function applyFilters() {
+        var q = (searchInput.value || '').toLowerCase().trim();
+        var b = branchSelect.value;
+        var s = statusSelect.value;
+        var d = docSelect.value;
+        var visible = 0;
+
+        rows.forEach(function (row) {
+          var matchQ = !q || row.getAttribute('data-name').indexOf(q) !== -1;
+          var matchB = b === 'all' || row.getAttribute('data-branch') === b;
+          var matchS = s === 'all' || row.getAttribute('data-status') === s;
+          var matchD = d === 'all' || row.getAttribute('data-doc') === d;
+          var show = matchQ && matchB && matchS && matchD;
+          row.hidden = !show;
+          if (show) visible++;
+        });
+
+        if (emptyState) emptyState.hidden = visible > 0;
+        if (countLabel) countLabel.textContent = 'Exibindo ' + visible + ' de ' + rows.length + ' registros filtrados (42 motoristas no total)';
+      }
+
+      [searchInput, branchSelect, statusSelect, docSelect].forEach(function (el) {
+        if (el) el.addEventListener('input', applyFilters);
+      });
+      if (clearBtn) {
+        clearBtn.addEventListener('click', function () {
+          searchInput.value = '';
+          branchSelect.value = 'all';
+          statusSelect.value = 'all';
+          docSelect.value = 'all';
+          applyFilters();
+        });
+      }
+
+      // Drawer
+      var drawer = document.getElementById('driver-detail-drawer');
+      var drawerName = document.getElementById('drawer-driver-name');
+      var drawerMeta = document.getElementById('drawer-driver-meta');
+      var drawerValidade = document.getElementById('drawer-driver-validade');
+
+      document.querySelectorAll('.view-driver-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          drawerName.textContent = btn.getAttribute('data-driver');
+          drawerMeta.textContent = btn.getAttribute('data-cnh') + ' · ' + btn.getAttribute('data-branch');
+          drawerValidade.textContent = btn.getAttribute('data-validade');
+          drawer.removeAttribute('hidden');
+        });
+      });
+      document.getElementById('close-drawer-btn').addEventListener('click', function () {
+        drawer.setAttribute('hidden', '');
+      });
+
+      // Modal & Toast
+      var modal = document.getElementById('driver-modal');
+      var toast = document.getElementById('driver-toast');
+      var toastMsg = document.getElementById('driver-toast-msg');
+
+      function showToast(msg) {
+        toastMsg.textContent = msg;
+        toast.removeAttribute('hidden');
+        setTimeout(function () { toast.setAttribute('hidden', ''); }, 3200);
+      }
+
+      document.getElementById('open-driver-modal-btn').addEventListener('click', function () {
+        modal.removeAttribute('hidden');
+      });
+      [document.getElementById('close-driver-modal'), document.getElementById('cancel-driver-modal')].forEach(function (btn) {
+        btn.addEventListener('click', function () { modal.setAttribute('hidden', ''); });
+      });
+      document.getElementById('driver-modal-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        modal.setAttribute('hidden', '');
+        showToast('Motorista cadastrado com sucesso.');
+      });
+
+      document.querySelectorAll('.attach-doc-btn, #drawer-attach-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          showToast('Solicitação de upload de documento aberta.');
+        });
+      });
+
+      var resolveBtn = document.getElementById('resolve-conflict-btn');
+      if (resolveBtn) {
+        resolveBtn.addEventListener('click', function () {
+          showToast('Escala reatribuída para Anderson Pereira Costa.');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,1132 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contratos — TAVRI Corporativo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FBB040',
+        'on-accent': '#2F3C4F',
+        'success': '#16A34A',
+        'on-success': '#FFFFFF',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#15803D',
+        'warning': '#FBB040',
+        'on-warning': '#2F3C4F',
+        'warning-container': '#FEF6E6',
+        'on-warning-container': '#9A5B00',
+        'info': '#506F86',
+        'on-info': '#FFFFFF',
+        'info-container': '#EEF3F7',
+        'on-info-container': '#2F3C4F',
+        'light-primary': '#2F3C4F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#F8FAFC',
+        'light-on-primary-container': '#2F3C4F',
+        'light-secondary': '#506F86',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EEF2F6',
+        'light-on-secondary-container': '#2F3C4F',
+        'light-tertiary': '#506F86',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FEF6E6',
+        'light-on-tertiary-container': '#2F3C4F',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEF2F2',
+        'light-on-error-container': '#B91C1C',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#1E293B',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#F1F5F9',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-surface-container-highest': '#CBD5E1',
+        'light-on-surface': '#1E293B',
+        'light-surface-variant': '#EEF2F6',
+        'light-on-surface-variant': '#506F86',
+        'light-outline': '#94A3B8',
+        'light-outline-variant': '#E2E8F0',
+        'light-inverse-surface': '#2F3C4F',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#FBB040',
+        'dark-primary': '#F8FAFC',
+        'dark-on-primary': '#2F3C4F',
+        'dark-primary-container': '#1E293B',
+        'dark-on-primary-container': '#F8FAFC',
+        'dark-secondary': '#94B0C4',
+        'dark-on-secondary': '#16202C',
+        'dark-secondary-container': '#2F3C4F',
+        'dark-on-secondary-container': '#F1F5F9',
+        'dark-tertiary': '#FBB040',
+        'dark-on-tertiary': '#2F3C4F',
+        'dark-tertiary-container': '#2F3C4F',
+        'dark-on-tertiary-container': '#FEF6E6',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#16202C',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#16202C',
+        'dark-surface-dim': '#16202C',
+        'dark-surface-bright': '#2F3C4F',
+        'dark-surface-container-lowest': '#16202C',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#2F3C4F',
+        'dark-surface-container-high': '#3E4F66',
+        'dark-surface-container-highest': '#506F86',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#2F3C4F',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#2F3C4F',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#2F3C4F',
+        'dark-inverse-primary': '#2F3C4F',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '10px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['15px', { lineHeight: '20px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .sidebar-collapsed { width: 72px !important; }
+    .sidebar-collapsed .sidebar-label,
+    .sidebar-collapsed .sidebar-chevron,
+    .sidebar-collapsed .sidebar-submenu,
+    .sidebar-collapsed .sidebar-section-label,
+    .sidebar-collapsed .sidebar-tenant-meta { display: none !important; }
+    .sidebar-collapsed .sidebar-item { justify-content: center; padding-left: 0; padding-right: 0; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex w-full" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="sidebar-backdrop" class="fixed inset-0 bg-light-primary/30 z-30 lg:hidden hidden" aria-hidden="true"></div>
+
+    <!-- Sidebar Lateral Recolhível (App Shell) -->
+    <aside id="app-sidebar" aria-label="Navegação principal" class="fixed lg:static inset-y-0 left-0 z-40 w-[248px] shrink-0 min-h-[1024px] bg-light-primary text-light-on-primary flex flex-col justify-between border-r border-light-secondary/40 transition-transform duration-surface-enter ease-surface-enter -translate-x-full lg:translate-x-0" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col">
+        <!-- Brand Header -->
+        <div class="h-16 px-gutter-lg flex items-center justify-between border-b border-light-secondary/40">
+          <a href="../visao-geral-executivo/VisaoGeralExecutivo.html" class="flex items-center gap-gutter-md min-w-0">
+            <div class="w-8 h-8 rounded bg-accent text-on-accent flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">directions_bus</span>
+            </div>
+            <div class="sidebar-label flex flex-col min-w-0">
+              <span class="font-headline text-headline-sm text-light-on-primary leading-tight" data-design-text-token="headline-sm">TAVRI</span>
+            </div>
+          </a>
+          <button id="collapse-sidebar-btn" type="button" aria-label="Recolher menu lateral" class="hidden lg:inline-flex items-center justify-center w-7 h-7 rounded border border-light-secondary/60 bg-light-secondary/30 text-light-on-primary hover:bg-light-secondary transition-colors duration-state-change">
+            <span id="collapse-icon" class="material-symbols-outlined text-[16px]">code</span>
+          </button>
+        </div>
+
+        <!-- 11 Navigation Groups -->
+        <nav class="p-gutter-md flex flex-col gap-gutter-xs overflow-y-auto">
+          <!-- 1. Visão geral -->
+          <a href="../visao-geral-executivo/VisaoGeralExecutivo.html" class="sidebar-item flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">pie_chart</span>
+            <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Visão geral</span>
+          </a>
+
+          <!-- 2. Notificações -->
+          <a href="#" class="sidebar-item flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">notifications</span>
+              <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Notificações</span>
+            </span>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="sidebar-label inline-flex items-center justify-center min-w-6 h-6 px-gutter-sm rounded-full bg-accent text-on-accent">
+              <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">4</span>
+            </span>
+          </a>
+
+          <!-- 3. Comercial -->
+          <div class="flex flex-col">
+            <button type="button" data-submenu-toggle="submenu-comercial" aria-expanded="false" class="sidebar-item w-full flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">business_center</span>
+                <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Comercial</span>
+              </span>
+              <span class="sidebar-chevron material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="submenu-comercial" class="sidebar-submenu hidden pl-9 pr-gutter-sm py-gutter-xs flex flex-col gap-gutter-xs">
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">CRM</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Empresas</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Oportunidades</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Propostas</a>
+            </div>
+          </div>
+
+          <!-- 4. Contratos (Ativo) -->
+          <a href="#" aria-current="page" class="sidebar-item flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded bg-light-secondary text-light-on-secondary border-l-2 border-accent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] text-accent shrink-0" aria-hidden="true">description</span>
+            <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Contratos</span>
+          </a>
+
+          <div class="my-gutter-xs border-t border-light-secondary/40"></div>
+          <span class="sidebar-section-label px-gutter-md pt-gutter-xs pb-gutter-xs font-label text-label-sm text-light-on-primary/75 uppercase tracking-wider" data-design-text-token="label-sm">Operação</span>
+
+          <!-- 5. Operações -->
+          <div class="flex flex-col">
+            <button type="button" data-submenu-toggle="submenu-operacoes" aria-expanded="false" class="sidebar-item w-full flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">route</span>
+                <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Operações</span>
+              </span>
+              <span class="sidebar-chevron material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="submenu-operacoes" class="sidebar-submenu hidden pl-9 pr-gutter-sm py-gutter-xs flex flex-col gap-gutter-xs">
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Painel operacional</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Passageiros</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Linhas e itinerários</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Programação</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Viagens</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Ocorrências</a>
+            </div>
+          </div>
+
+          <!-- 6. Frota -->
+          <div class="flex flex-col">
+            <button type="button" data-submenu-toggle="submenu-frota" aria-expanded="false" class="sidebar-item w-full flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">airport_shuttle</span>
+                <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Frota</span>
+              </span>
+              <span class="sidebar-chevron material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="submenu-frota" class="sidebar-submenu hidden pl-9 pr-gutter-sm py-gutter-xs flex flex-col gap-gutter-xs">
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Veículos</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Manutenções</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Documentos</a>
+            </div>
+          </div>
+
+          <!-- 7. Pessoas -->
+          <div class="flex flex-col">
+            <button type="button" data-submenu-toggle="submenu-pessoas" aria-expanded="false" class="sidebar-item w-full flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">group</span>
+                <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Pessoas</span>
+              </span>
+              <span class="sidebar-chevron material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="submenu-pessoas" class="sidebar-submenu hidden pl-9 pr-gutter-sm py-gutter-xs flex flex-col gap-gutter-xs">
+              <a href="../motoristas-escalas/MotoristasEscalas.html" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Motoristas</a>
+              <a href="../motoristas-escalas/MotoristasEscalas.html" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Escalas</a>
+              <a href="../gestao-usuarios-permissoes/GestaoUsuariosPermissoes.html" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Usuários e permissões</a>
+            </div>
+          </div>
+
+          <!-- 8. Financeiro -->
+          <div class="flex flex-col">
+            <button type="button" data-submenu-toggle="submenu-financeiro" aria-expanded="false" class="sidebar-item w-full flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">payments</span>
+                <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Financeiro</span>
+              </span>
+              <span class="sidebar-chevron material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="submenu-financeiro" class="sidebar-submenu hidden pl-9 pr-gutter-sm py-gutter-xs flex flex-col gap-gutter-xs">
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Visão financeira</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Medições</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Contas a receber</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Contas a pagar</a>
+              <a href="#" class="py-1 font-body text-body-sm text-light-on-primary/70 hover:text-light-on-primary" data-design-text-token="body-sm">Despesas</a>
+            </div>
+          </div>
+
+          <div class="my-gutter-xs border-t border-light-secondary/40"></div>
+          <span class="sidebar-section-label px-gutter-md pt-gutter-xs pb-gutter-xs font-label text-label-sm text-light-on-primary/75 uppercase tracking-wider" data-design-text-token="label-sm">Gestão</span>
+
+          <!-- 9. Relatórios -->
+          <a href="#" class="sidebar-item flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">bar_chart</span>
+            <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Relatórios</span>
+          </a>
+
+          <!-- 10. Documentos -->
+          <a href="#" class="sidebar-item flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">folder_open</span>
+            <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Documentos</span>
+          </a>
+
+          <!-- 11. Configurações -->
+          <a href="../configuracoes-sistema/ConfiguracoesSistema.html" class="sidebar-item flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-primary/80 hover:text-light-on-primary hover:bg-light-secondary/40 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">settings</span>
+            <span class="sidebar-label font-label text-label-lg" data-design-text-token="label-lg">Configurações</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Workspace / Tenant Switcher Footer -->
+      <div class="p-gutter-md border-t border-light-secondary/40">
+        <button type="button" class="sidebar-item w-full flex items-center justify-between gap-gutter-sm px-gutter-sm py-gutter-xs rounded hover:bg-light-secondary/40 transition-colors duration-state-change">
+          <span class="flex items-center gap-gutter-sm min-w-0">
+            <span class="w-7 h-7 rounded bg-accent text-on-accent flex items-center justify-center shrink-0">
+              <span class="font-label text-label-md text-on-accent" data-design-text-token="label-md">T</span>
+            </span>
+            <span class="sidebar-tenant-meta flex flex-col items-start min-w-0">
+              <span class="font-label text-label-md text-light-on-primary leading-tight" data-design-text-token="label-md">TAVRI Transportes</span>
+              <span class="font-body text-body-sm text-light-on-primary/70 leading-tight" data-design-text-token="body-sm">Plano Enterprise</span>
+            </span>
+          </span>
+          <span class="sidebar-chevron material-symbols-outlined text-[16px] text-light-on-primary/70" aria-hidden="true">unfold_more</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Column -->
+    <div class="flex-1 min-w-0 flex flex-col bg-light-surface-container-low">
+
+      <!-- Global Header (Identical to Shell) -->
+      <header class="sticky top-0 z-20 h-16 bg-light-surface border-b border-light-outline-variant px-gutter-lg lg:px-gutter-xl flex items-center justify-between gap-gutter-lg">
+        <!-- Left: Mobile Menu + Global Search with Shortcut Badge -->
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <button id="mobile-menu-btn" type="button" aria-label="Abrir menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface-variant hover:bg-light-secondary-container">
+            <span class="material-symbols-outlined text-[20px]">menu</span>
+          </button>
+
+          <div class="hidden sm:flex relative items-center w-64 md:w-80">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" aria-label="Busca global" placeholder="Buscar contrato, linha ou placa..." class="w-full pl-9 pr-14 py-1.5 rounded bg-light-surface border border-light-outline-variant text-body-sm font-body text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            <span class="absolute right-2 px-1.5 py-0.5 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant pointer-events-none" data-design-text-token="mono-sm">⌘ F</span>
+          </div>
+        </div>
+
+        <!-- Right: Branch Selector, Help, Notifications, User -->
+        <div class="flex items-center gap-gutter-sm lg:gap-gutter-md">
+          <div class="hidden md:flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">location_on</span>
+            <select aria-label="Selecionar filial" class="rounded bg-light-surface border border-light-outline-variant py-1.5 pl-gutter-sm pr-7 font-label text-label-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="all">Todas as filiais (3)</option>
+              <option value="sp">Filial SP Capital</option>
+              <option value="campinas">Filial Campinas</option>
+              <option value="abc">Filial ABC Paulista</option>
+            </select>
+          </div>
+
+          <button type="button" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-1.5 rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-secondary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">help</span>
+            <span class="font-label text-label-md" data-design-text-token="label-md">Central de ajuda</span>
+          </button>
+
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Abrir notificações" class="relative inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface-variant hover:bg-light-secondary-container hover:text-light-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">notifications</span>
+            <!-- COMPONENT: badge-dot -->
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Notificações não lidas" class="absolute top-2 right-2 w-2 h-2 rounded-full bg-light-primary"></span>
+          </button>
+
+          <button type="button" class="flex items-center gap-gutter-sm pl-gutter-xs pr-gutter-xs py-1 rounded hover:bg-light-secondary-container transition-colors duration-state-change">
+            <div class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span class="font-label text-label-md" data-design-text-token="label-md">RM</span>
+            </div>
+            <span class="hidden xl:inline font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Ricardo M.</span>
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content Area -->
+      <main class="flex-1 p-gutter-lg lg:p-page-margin pb-24 max-w-[1440px] w-full mx-auto flex flex-col gap-gutter-xl">
+
+        <!-- Breadcrumb + Page Title -->
+        <section class="flex flex-col gap-gutter-md">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">TAVRI</span>
+            <span class="material-symbols-outlined text-[14px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Contratos</span>
+          </nav>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Contratos</h1>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Vigências, serviços de fretamento, regras comerciais, SLA de pontualidade e aditivos.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <!-- COMPONENT: button-secondary -->
+              <button id="export-contracts-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-surface text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Exportar lista</span>
+              </button>
+              <!-- COMPONENT: button-with-icon -->
+              <button id="open-wizard-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Novo contrato</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Summary KPI Row (3 Cards) -->
+        <section aria-label="Indicadores contratuais" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="h-full p-gutter-lg rounded-md bg-light-surface border border-light-outline-variant flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Contratos ativos</span>
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">description</span>
+            </div>
+            <div class="flex items-baseline gap-gutter-sm">
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">18</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">14 empresas contratantes</span>
+            </div>
+          </article>
+
+          <article class="h-full p-gutter-lg rounded-md bg-light-surface border border-light-outline-variant flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Receita mensal contratada</span>
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">payments</span>
+            </div>
+            <div class="flex items-baseline gap-gutter-sm">
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">R$ 846.400,00</span>
+              <span class="font-body text-body-sm text-on-success-container tabular-nums" data-design-text-token="body-sm">+6,2%</span>
+            </div>
+          </article>
+
+          <article class="h-full p-gutter-lg rounded-md bg-light-surface border border-light-outline-variant flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Vencimentos em 30 dias</span>
+              <span class="material-symbols-outlined text-[18px] text-warning" aria-hidden="true">event_upcoming</span>
+            </div>
+            <div class="flex items-baseline gap-gutter-sm">
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">2</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">R$ 292.700,00 em renovação</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Filters Bar -->
+        <section aria-label="Filtros de contratos" class="p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md flex-1">
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+              <input id="contract-search" type="search" aria-label="Buscar contrato" placeholder="Buscar código ou empresa..." class="w-full pl-9 pr-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-sm font-body text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            </div>
+
+            <select id="contract-branch-filter" aria-label="Filtrar por filial" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-sm font-body text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="all">Todas as filiais</option>
+              <option value="SP Capital">Filial SP Capital</option>
+              <option value="Campinas">Filial Campinas</option>
+              <option value="ABC Paulista">Filial ABC Paulista</option>
+            </select>
+
+            <select id="contract-modality-filter" aria-label="Filtrar por modalidade" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-sm font-body text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="all">Todas as modalidades</option>
+              <option value="Fretamento contínuo">Fretamento contínuo</option>
+              <option value="Turno industrial">Turno industrial</option>
+              <option value="Executivo">Executivo</option>
+            </select>
+
+            <select id="contract-status-filter" aria-label="Filtrar por status" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-sm font-body text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="all">Todos os status</option>
+              <option value="Ativo">Ativo</option>
+              <option value="Vence em 18 dias">Vence em breve</option>
+              <option value="Em renovação">Em renovação</option>
+              <option value="Encerrado">Encerrado</option>
+            </select>
+          </div>
+
+          <button id="clear-contract-filters" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-secondary-container transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">filter_alt_off</span>
+            <span class="font-label text-label-md" data-design-text-token="label-md">Limpar filtros</span>
+          </button>
+        </section>
+
+        <!-- Contracts Table -->
+        <section aria-label="Lista de contratos" class="flex flex-col gap-gutter-lg">
+          <div class="w-full overflow-x-auto">
+            <!-- COMPONENT: table-standard -->
+            <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Contrato</span></th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Empresa contratante</span></th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Modalidade / Linhas</span></th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Vigência</span></th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant text-right"><span data-design-text-token="label-md">Valor mensal</span></th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">SLA</span></th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Status</span></th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant text-right"><span data-design-text-token="label-md">Ações</span></th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                  <!-- Row 1 -->
+                  <tr class="contract-row hover:bg-light-surface-container-low transition-colors duration-state-change" data-query="ctr-2026-014 biofarma labs ltda" data-branch="SP Capital" data-modality="Fretamento contínuo" data-status="Ativo">
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-md text-light-on-surface whitespace-nowrap" data-design-text-token="mono-md">CTR-2026-014</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">BioFarma Labs Ltda</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Filial SP Capital</span>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex flex-col">
+                        <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Fretamento contínuo</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">4 linhas · 160 passageiros</span>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">31/12/2026</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md text-right">
+                      <span class="font-mono text-mono-md text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-md">R$ 142.800,00</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-sm text-on-success-container tabular-nums" data-design-text-token="mono-sm">98,5%</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-success-container text-on-success-container whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Ativo</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md text-right">
+                      <button type="button" class="view-contract-btn px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface font-label text-label-md text-light-on-surface hover:bg-light-secondary-container" data-code="CTR-2026-014" data-company="BioFarma Labs Ltda" data-branch="Filial SP Capital" data-vigencia="31/12/2026" data-valor="R$ 142.800,00" data-sla="98,5%">
+                        <span data-design-text-token="label-md">Detalhes</span>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <!-- Row 2 -->
+                  <tr class="contract-row hover:bg-light-surface-container-low transition-colors duration-state-change" data-query="ctr-2025-008 metalurgica sul s.a." data-branch="ABC Paulista" data-modality="Turno industrial" data-status="Vence em 18 dias">
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-md text-light-on-surface whitespace-nowrap" data-design-text-token="mono-md">CTR-2025-008</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Metalúrgica Sul S.A.</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Filial ABC Paulista</span>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex flex-col">
+                        <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Turno industrial</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">6 linhas · 248 passageiros</span>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-sm text-on-warning-container tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">05/01/2027</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md text-right">
+                      <span class="font-mono text-mono-md text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-md">R$ 218.500,00</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">97,2%</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-warning-container text-on-warning-container whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">schedule</span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Vence em 18 dias</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md text-right">
+                      <button type="button" class="view-contract-btn px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface font-label text-label-md text-light-on-surface hover:bg-light-secondary-container" data-code="CTR-2025-008" data-company="Metalúrgica Sul S.A." data-branch="Filial ABC Paulista" data-vigencia="05/01/2027" data-valor="R$ 218.500,00" data-sla="97,2%">
+                        <span data-design-text-token="label-md">Detalhes</span>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <!-- Row 3 -->
+                  <tr class="contract-row hover:bg-light-surface-container-low transition-colors duration-state-change" data-query="ctr-2026-019 grupo logistica paulista" data-branch="Campinas" data-modality="Fretamento contínuo" data-status="Ativo">
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-md text-light-on-surface whitespace-nowrap" data-design-text-token="mono-md">CTR-2026-019</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Grupo Logística Paulista</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Filial Campinas</span>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex flex-col">
+                        <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Fretamento contínuo</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">3 linhas · 112 passageiros</span>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">30/09/2027</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md text-right">
+                      <span class="font-mono text-mono-md text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-md">R$ 96.400,00</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-sm text-on-success-container tabular-nums" data-design-text-token="mono-sm">99,1%</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-success-container text-on-success-container whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Ativo</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md text-right">
+                      <button type="button" class="view-contract-btn px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface font-label text-label-md text-light-on-surface hover:bg-light-secondary-container" data-code="CTR-2026-019" data-company="Grupo Logística Paulista" data-branch="Filial Campinas" data-vigencia="30/09/2027" data-valor="R$ 96.400,00" data-sla="99,1%">
+                        <span data-design-text-token="label-md">Detalhes</span>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <!-- Row 4 -->
+                  <tr class="contract-row hover:bg-light-surface-container-low transition-colors duration-state-change" data-query="ctr-2025-011 industrias texteis vale" data-branch="Campinas" data-modality="Turno industrial" data-status="Em renovação">
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-md text-light-on-surface whitespace-nowrap" data-design-text-token="mono-md">CTR-2025-011</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Indústrias Têxteis Vale</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Filial Campinas</span>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex flex-col">
+                        <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Turno industrial</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">2 linhas · 84 passageiros</span>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-sm text-on-warning-container tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">12/01/2027</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md text-right">
+                      <span class="font-mono text-mono-md text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-md">R$ 74.200,00</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">96,8%</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-info-container text-on-info-container whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">autorenew</span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Em renovação</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md text-right">
+                      <button type="button" class="view-contract-btn px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface font-label text-label-md text-light-on-surface hover:bg-light-secondary-container" data-code="CTR-2025-011" data-company="Indústrias Têxteis Vale" data-branch="Filial Campinas" data-vigencia="12/01/2027" data-valor="R$ 74.200,00" data-sla="96,8%">
+                        <span data-design-text-token="label-md">Detalhes</span>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <!-- Row 5 -->
+                  <tr class="contract-row hover:bg-light-surface-container-low transition-colors duration-state-change" data-query="ctr-2026-022 techpark corporativo" data-branch="SP Capital" data-modality="Executivo" data-status="Ativo">
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-md text-light-on-surface whitespace-nowrap" data-design-text-token="mono-md">CTR-2026-022</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">TechPark Corporativo</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Filial SP Capital</span>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex flex-col">
+                        <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Executivo</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">5 linhas · 195 passageiros</span>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">15/11/2027</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md text-right">
+                      <span class="font-mono text-mono-md text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-md">R$ 189.000,00</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-sm text-on-success-container tabular-nums" data-design-text-token="mono-sm">99,4%</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-success-container text-on-success-container whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Ativo</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md text-right">
+                      <button type="button" class="view-contract-btn px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface font-label text-label-md text-light-on-surface hover:bg-light-secondary-container" data-code="CTR-2026-022" data-company="TechPark Corporativo" data-branch="Filial SP Capital" data-vigencia="15/11/2027" data-valor="R$ 189.000,00" data-sla="99,4%">
+                        <span data-design-text-token="label-md">Detalhes</span>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <!-- Row 6 -->
+                  <tr class="contract-row hover:bg-light-surface-container-low transition-colors duration-state-change" data-query="ctr-2024-003 alimentos serra verde" data-branch="ABC Paulista" data-modality="Fretamento contínuo" data-status="Encerrado">
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-md text-light-on-surface-variant whitespace-nowrap" data-design-text-token="mono-md">CTR-2024-003</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Alimentos Serra Verde</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Filial ABC Paulista</span>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <div class="flex flex-col">
+                        <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Fretamento contínuo</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">2 linhas · 76 passageiros</span>
+                      </div>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">30/11/2026</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md text-right">
+                      <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums whitespace-nowrap" data-design-text-token="mono-md">R$ 62.100,00</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">98,0%</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-secondary-container text-light-on-surface-variant whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">archive</span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Encerrado</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md text-right">
+                      <button type="button" class="view-contract-btn px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface font-label text-label-md text-light-on-surface hover:bg-light-secondary-container" data-code="CTR-2024-003" data-company="Alimentos Serra Verde" data-branch="Filial ABC Paulista" data-vigencia="30/11/2026" data-valor="R$ 62.100,00" data-sla="98,0%">
+                        <span data-design-text-token="label-md">Detalhes</span>
+                      </button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div id="contracts-empty-state" hidden class="p-section flex flex-col items-center justify-center text-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[32px] text-light-on-surface-variant" aria-hidden="true">description</span>
+                <p class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Nenhum contrato encontrado</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Limpe os filtros aplicados para visualizar todos os contratos cadastrados.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pagination Footer -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <span id="contracts-count-label" class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Exibindo 6 de 6 registros filtrados (18 contratos no total)</span>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" disabled class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface text-light-outline cursor-not-allowed font-label text-label-md">
+                <span data-design-text-token="label-md">Anterior</span>
+              </button>
+              <button type="button" aria-current="page" class="inline-flex items-center justify-center w-8 h-8 rounded bg-light-primary text-light-on-primary font-mono text-mono-sm tabular-nums">
+                <span data-design-text-token="mono-sm">1</span>
+              </button>
+              <button type="button" class="inline-flex items-center justify-center w-8 h-8 rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-secondary-container font-mono text-mono-sm tabular-nums">
+                <span data-design-text-token="mono-sm">2</span>
+              </button>
+              <button type="button" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-secondary-container font-label text-label-md">
+                <span data-design-text-token="label-md">Próxima</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Contract Detail Drawer -->
+  <div id="contract-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="drawer-contract-code" class="fixed inset-0 z-50 flex justify-end bg-light-primary/40">
+    <div class="w-full max-w-xl min-h-[1024px] bg-light-surface border-l border-light-outline-variant p-gutter-xl flex flex-col justify-between gap-gutter-xl overflow-y-auto" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-start justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+          <div class="flex flex-col gap-gutter-xs">
+            <span id="drawer-contract-code" class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">CTR-2026-014</span>
+            <h2 id="drawer-contract-company" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">BioFarma Labs Ltda</h2>
+            <span id="drawer-contract-branch" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Filial SP Capital</span>
+          </div>
+          <button id="close-contract-drawer" type="button" aria-label="Fechar detalhes do contrato" class="w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-secondary-container hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </div>
+
+        <!-- Key Commercial Rules & SLA -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+          <div class="p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Vigência até</span>
+            <span id="drawer-contract-vigencia" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">31/12/2026</span>
+          </div>
+          <div class="p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Valor mensal</span>
+            <span id="drawer-contract-valor" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">R$ 142.800,00</span>
+          </div>
+          <div class="p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">SLA Pontualidade</span>
+            <span id="drawer-contract-sla" class="font-mono text-mono-md text-on-success-container tabular-nums" data-design-text-token="mono-md">98,5%</span>
+          </div>
+        </div>
+
+        <!-- Regras Comerciais -->
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Regras comerciais e medição</h3>
+          <div class="p-gutter-md rounded border border-light-outline-variant flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Modelo de medição</span>
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Viagem realizada + Franquia km</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Índice de reajuste anual</span>
+              <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">IPCA (mês base Jan)</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Prazo de pagamento</span>
+              <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">30 dias após aprovação</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Aditivos e Anexos -->
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Aditivos e anexos</h3>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low">
+              <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Minuta-Contrato-Assinada.pdf</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">2,8 MB</span>
+            </div>
+            <div class="flex items-center justify-between p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low">
+              <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Termo-Aditivo-01-Linha-L104.pdf</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">940 KB</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-end gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+        <button id="drawer-addendum-btn" type="button" class="px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-90">
+          <span data-design-text-token="label-lg">Registrar aditivo</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Multi-Step Contract Wizard Modal -->
+  <div id="contract-wizard-modal" hidden role="dialog" aria-modal="true" aria-labelledby="wizard-title" class="fixed inset-0 z-50 flex items-center justify-center bg-light-primary/40 p-gutter-lg">
+    <div class="w-full max-w-xl rounded-lg bg-light-surface border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-start justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 id="wizard-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Novo contrato corporativo</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Preencha os dados em 3 etapas para ativar a operação e a medição.</p>
+        </div>
+        <button id="close-wizard-btn" type="button" aria-label="Fechar assistente" class="w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-secondary-container">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+
+      <!-- Stepper Indicator -->
+      <div class="grid grid-cols-3 gap-gutter-sm pb-gutter-md border-b border-light-outline-variant">
+        <div id="step-ind-1" class="flex items-center gap-gutter-xs font-label text-label-md text-light-on-surface">
+          <span class="w-6 h-6 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-mono-sm">1</span>
+          <span data-design-text-token="label-md">Empresa e vigência</span>
+        </div>
+        <div id="step-ind-2" class="flex items-center gap-gutter-xs font-label text-label-md text-light-on-surface-variant">
+          <span class="w-6 h-6 rounded-full bg-light-surface-container border border-light-outline-variant flex items-center justify-center font-mono text-mono-sm">2</span>
+          <span data-design-text-token="label-md">Serviços e linhas</span>
+        </div>
+        <div id="step-ind-3" class="flex items-center gap-gutter-xs font-label text-label-md text-light-on-surface-variant">
+          <span class="w-6 h-6 rounded-full bg-light-surface-container border border-light-outline-variant flex items-center justify-center font-mono text-mono-sm">3</span>
+          <span data-design-text-token="label-md">Comercial e SLA</span>
+        </div>
+      </div>
+
+      <form id="contract-wizard-form" class="flex flex-col gap-gutter-lg">
+        <!-- Step 1 -->
+        <div id="wizard-step-1" class="wizard-step flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Empresa contratante *</span>
+            <select class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-md font-body text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option>BioFarma Labs Ltda</option>
+              <option>Metalúrgica Sul S.A.</option>
+              <option>Grupo Logística Paulista</option>
+              <option>TechPark Corporativo</option>
+            </select>
+          </label>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Início da vigência *</span>
+              <input type="text" value="01/01/2027" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-md font-mono text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Término da vigência *</span>
+              <input type="text" value="31/12/2027" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-md font-mono text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            </label>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div id="wizard-step-2" hidden class="wizard-step flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Modalidade do serviço</span>
+            <select class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-md font-body text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option>Fretamento contínuo</option>
+              <option>Turno industrial</option>
+              <option>Executivo</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Quantidade estimada de linhas</span>
+            <input type="number" value="3" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-md font-mono text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+          </label>
+        </div>
+
+        <!-- Step 3 -->
+        <div id="wizard-step-3" hidden class="wizard-step flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Valor mensal estimado (R$)</span>
+              <input type="text" value="R$ 110.000,00" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-md font-mono text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Meta SLA de pontualidade (%)</span>
+              <input type="text" value="98,0%" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-md font-mono text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            </label>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+          <button id="wizard-prev-btn" type="button" hidden class="px-gutter-lg py-gutter-sm rounded bg-light-surface border border-light-outline-variant font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">
+            <span data-design-text-token="label-lg">Anterior</span>
+          </button>
+          <div class="flex items-center gap-gutter-sm ml-auto">
+            <button id="wizard-next-btn" type="button" class="px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-90">
+              <span data-design-text-token="label-lg">Próxima etapa</span>
+            </button>
+            <button id="wizard-submit-btn" type="submit" hidden class="px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-90">
+              <span data-design-text-token="label-lg">Criar contrato</span>
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div id="contract-toast" hidden role="status" class="fixed bottom-6 right-6 z-50 flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-primary text-light-on-primary border border-light-outline-variant">
+    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+    <span id="contract-toast-msg" class="font-label text-label-md" data-design-text-token="label-md">Ação concluída com sucesso.</span>
+  </div>
+
+  <script>
+    (function () {
+      var sidebar = document.getElementById('app-sidebar');
+      var backdrop = document.getElementById('sidebar-backdrop');
+      var mobileBtn = document.getElementById('mobile-menu-btn');
+      var collapseBtn = document.getElementById('collapse-sidebar-btn');
+
+      if (mobileBtn) {
+        mobileBtn.addEventListener('click', function () {
+          sidebar.classList.remove('-translate-x-full');
+          backdrop.classList.remove('hidden');
+        });
+      }
+      if (backdrop) {
+        backdrop.addEventListener('click', function () {
+          sidebar.classList.add('-translate-x-full');
+          backdrop.classList.add('hidden');
+        });
+      }
+      if (collapseBtn) {
+        collapseBtn.addEventListener('click', function () {
+          sidebar.classList.toggle('sidebar-collapsed');
+        });
+      }
+
+      document.querySelectorAll('[data-submenu-toggle]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = document.getElementById(btn.getAttribute('data-submenu-toggle'));
+          if (!target) return;
+          var expanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!expanded));
+          target.classList.toggle('hidden');
+          var chev = btn.querySelector('.sidebar-chevron');
+          if (chev) chev.textContent = expanded ? 'expand_more' : 'expand_less';
+        });
+      });
+
+      // Filters
+      var searchInput = document.getElementById('contract-search');
+      var branchSelect = document.getElementById('contract-branch-filter');
+      var modalitySelect = document.getElementById('contract-modality-filter');
+      var statusSelect = document.getElementById('contract-status-filter');
+      var clearBtn = document.getElementById('clear-contract-filters');
+      var rows = document.querySelectorAll('.contract-row');
+      var emptyState = document.getElementById('contracts-empty-state');
+      var countLabel = document.getElementById('contracts-count-label');
+
+      function applyFilters() {
+        var q = (searchInput.value || '').toLowerCase().trim();
+        var b = branchSelect.value;
+        var m = modalitySelect.value;
+        var s = statusSelect.value;
+        var visible = 0;
+
+        rows.forEach(function (row) {
+          var matchQ = !q || row.getAttribute('data-query').indexOf(q) !== -1;
+          var matchB = b === 'all' || row.getAttribute('data-branch') === b;
+          var matchM = m === 'all' || row.getAttribute('data-modality') === m;
+          var matchS = s === 'all' || row.getAttribute('data-status') === s;
+          var show = matchQ && matchB && matchM && matchS;
+          row.hidden = !show;
+          if (show) visible++;
+        });
+
+        if (emptyState) emptyState.hidden = visible > 0;
+        if (countLabel) countLabel.textContent = 'Exibindo ' + visible + ' de ' + rows.length + ' registros filtrados (18 contratos no total)';
+      }
+
+      [searchInput, branchSelect, modalitySelect, statusSelect].forEach(function (el) {
+        if (el) el.addEventListener('input', applyFilters);
+      });
+      if (clearBtn) {
+        clearBtn.addEventListener('click', function () {
+          searchInput.value = '';
+          branchSelect.value = 'all';
+          modalitySelect.value = 'all';
+          statusSelect.value = 'all';
+          applyFilters();
+        });
+      }
+
+      // Contract Detail Drawer
+      var drawer = document.getElementById('contract-drawer');
+      document.querySelectorAll('.view-contract-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.getElementById('drawer-contract-code').textContent = btn.getAttribute('data-code');
+          document.getElementById('drawer-contract-company').textContent = btn.getAttribute('data-company');
+          document.getElementById('drawer-contract-branch').textContent = btn.getAttribute('data-branch');
+          document.getElementById('drawer-contract-vigencia').textContent = btn.getAttribute('data-vigencia');
+          document.getElementById('drawer-contract-valor').textContent = btn.getAttribute('data-valor');
+          document.getElementById('drawer-contract-sla').textContent = btn.getAttribute('data-sla');
+          drawer.removeAttribute('hidden');
+        });
+      });
+      document.getElementById('close-contract-drawer').addEventListener('click', function () {
+        drawer.setAttribute('hidden', '');
+      });
+
+      // Wizard Modal
+      var wizard = document.getElementById('contract-wizard-modal');
+      var currentStep = 1;
+      var prevBtn = document.getElementById('wizard-prev-btn');
+      var nextBtn = document.getElementById('wizard-next-btn');
+      var submitBtn = document.getElementById('wizard-submit-btn');
+
+      function updateWizardStep(step) {
+        currentStep = step;
+        [1, 2, 3].forEach(function (n) {
+          var panel = document.getElementById('wizard-step-' + n);
+          if (n === step) panel.removeAttribute('hidden');
+          else panel.setAttribute('hidden', '');
+        });
+        prevBtn.hidden = step === 1;
+        nextBtn.hidden = step === 3;
+        submitBtn.hidden = step !== 3;
+      }
+
+      document.getElementById('open-wizard-btn').addEventListener('click', function () {
+        updateWizardStep(1);
+        wizard.removeAttribute('hidden');
+      });
+      document.getElementById('close-wizard-btn').addEventListener('click', function () {
+        wizard.setAttribute('hidden', '');
+      });
+      prevBtn.addEventListener('click', function () { if (currentStep > 1) updateWizardStep(currentStep - 1); });
+      nextBtn.addEventListener('click', function () { if (currentStep < 3) updateWizardStep(currentStep + 1); });
+
+      var toast = document.getElementById('contract-toast');
+      var toastMsg = document.getElementById('contract-toast-msg');
+      function showToast(msg) {
+        toastMsg.textContent = msg;
+        toast.removeAttribute('hidden');
+        setTimeout(function () { toast.setAttribute('hidden', ''); }, 3200);
+      }
+
+      document.getElementById('contract-wizard-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        wizard.setAttribute('hidden', '');
+        showToast('Contrato criado e enviado para ativação.');
+      });
+      document.getElementById('export-contracts-btn').addEventListener('click', function () {
+        showToast('Exportação de contratos preparada.');
+      });
+      document.getElementById('drawer-addendum-btn').addEventListener('click', function () {
+        showToast('Solicitação de termo aditivo iniciada.');
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,290 @@
+// ============================================================================
+// TAVRI Corporativo — Design Tokens (SCSS)
+// Gerado a partir do design system do Google Stitch (stitch/tavri_corporativo_design_system.md)
+// Fonte: telas exportadas do Stitch em stitch/*/code.html
+// ============================================================================
+
+// ----------------------------------------------------------------------------
+// Cores — Paleta corporativa TAVRI
+// ----------------------------------------------------------------------------
+$tavri-primary: #2F3C4F;      // azul-marinho ardósia
+$tavri-on-primary: #FFFFFF;
+
+$tavri-secondary: #506F86;    // azul aço
+$tavri-on-secondary: #FFFFFF;
+
+$tavri-accent: #FBB040;       // âmbar quente
+$tavri-on-accent: #2F3C4F;
+
+// Semânticas
+$tavri-success: #16A34A;
+$tavri-on-success: #FFFFFF;
+$tavri-success-container: #ECFDF5;
+$tavri-on-success-container: #15803D;
+
+$tavri-warning: #FBB040;
+$tavri-on-warning: #2F3C4F;
+$tavri-warning-container: #FEF6E6;
+$tavri-on-warning-container: #9A5B00;
+
+$tavri-info: #506F86;
+$tavri-on-info: #FFFFFF;
+$tavri-info-container: #EEF3F7;
+$tavri-on-info-container: #2F3C4F;
+
+$tavri-error: #DC2626;
+$tavri-on-error: #FFFFFF;
+$tavri-error-container: #FEF2F2;
+$tavri-on-error-container: #B91C1C;
+
+// Superfícies (claro)
+$tavri-bg: #FFFFFF;
+$tavri-on-bg: #1E293B;
+$tavri-surface: #FFFFFF;
+$tavri-surface-dim: #F1F5F9;
+$tavri-surface-bright: #FFFFFF;
+$tavri-surface-container-lowest: #FFFFFF;
+$tavri-surface-container-low: #F8FAFC;   // área de trabalho
+$tavri-surface-container: #F1F5F9;
+$tavri-surface-container-high: #E2E8F0;  // cabeçalhos de tabela, bordas
+$tavri-surface-container-highest: #CBD5E1;
+$tavri-on-surface: #1E293B;
+$tavri-surface-variant: #EEF2F6;
+$tavri-on-surface-variant: #506F86;
+
+// Bordas e outlines
+$tavri-outline: #94A3B8;
+$tavri-outline-variant: #E2E8F0;
+
+// Inverso (sobre superfície escura)
+$tavri-inverse-surface: #2F3C4F;
+$tavri-inverse-on-surface: #FFFFFF;
+$tavri-inverse-primary: #FBB040;
+
+// ----------------------------------------------------------------------------
+// Espaçamentos (múltiplos de 4px e 8px)
+// ----------------------------------------------------------------------------
+$tavri-gutter-xs: 4px;
+$tavri-gutter-sm: 8px;
+$tavri-gutter-md: 12px;
+$tavri-gutter-lg: 16px;
+$tavri-gutter-xl: 24px;
+$tavri-section: 32px;
+$tavri-page-margin: 24px;
+
+// ----------------------------------------------------------------------------
+// Formas (border-radius)
+// ----------------------------------------------------------------------------
+$tavri-radius-sm: 4px;
+$tavri-radius: 6px;
+$tavri-radius-md: 8px;
+$tavri-radius-lg: 10px;
+$tavri-radius-xl: 12px;
+$tavri-radius-full: 9999px;
+
+// ----------------------------------------------------------------------------
+// Tipografia
+// ----------------------------------------------------------------------------
+$tavri-font-sans: "Inter", sans-serif;
+$tavri-font-mono: "JetBrains Mono", monospace;
+
+// Tamanhos / pesos / line-height / letter-spacing
+$tavri-display-lg: (36px, 42px, 700, -0.5px);
+$tavri-headline-lg: (24px, 32px, 600, -0.3px);
+$tavri-headline-md: (18px, 24px, 600, -0.2px);
+$tavri-headline-sm: (15px, 20px, 600, -0.1px);
+$tavri-body-lg: (15px, 22px, 400, 0);
+$tavri-body-md: (14px, 20px, 400, 0);
+$tavri-body-sm: (12px, 18px, 400, 0);
+$tavri-label-lg: (14px, 20px, 500, 0);
+$tavri-label-md: (12px, 16px, 500, 0);
+$tavri-label-sm: (12px, 14px, 500, 0.1px);
+$tavri-mono-md: (13px, 18px, 500, 0);
+$tavri-mono-sm: (12px, 16px, 500, 0.1px);
+
+// ----------------------------------------------------------------------------
+// Layout shell
+// ----------------------------------------------------------------------------
+$tavri-sidebar-expanded: 248px;
+$tavri-sidebar-collapsed: 72px;
+$tavri-header-height: 64px;
+$tavri-content-max-width: 1440px;
+$tavri-grid-columns: 12;
+
+// ----------------------------------------------------------------------------
+// Motion (respeitar prefers-reduced-motion)
+// ----------------------------------------------------------------------------
+$tavri-duration-state-change: 100ms;
+$tavri-duration-surface-enter: 200ms;
+$tavri-duration-surface-exit: 150ms;
+$tavri-ease-state-change: ease-out;
+$tavri-ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+$tavri-ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+
+// ----------------------------------------------------------------------------
+// Variáveis CSS custom properties (consumo direto em Angular/SCSS)
+// ----------------------------------------------------------------------------
+:root {
+  // Cores primárias
+  --tavri-color-primary: #{$tavri-primary};
+  --tavri-color-on-primary: #{$tavri-on-primary};
+  --tavri-color-secondary: #{$tavri-secondary};
+  --tavri-color-on-secondary: #{$tavri-on-secondary};
+  --tavri-color-accent: #{$tavri-accent};
+  --tavri-color-on-accent: #{$tavri-on-accent};
+
+  // Semânticas
+  --tavri-color-success: #{$tavri-success};
+  --tavri-color-success-container: #{$tavri-success-container};
+  --tavri-color-on-success-container: #{$tavri-on-success-container};
+  --tavri-color-warning: #{$tavri-warning};
+  --tavri-color-warning-container: #{$tavri-warning-container};
+  --tavri-color-on-warning-container: #{$tavri-on-warning-container};
+  --tavri-color-info: #{$tavri-info};
+  --tavri-color-info-container: #{$tavri-info-container};
+  --tavri-color-on-info-container: #{$tavri-on-info-container};
+  --tavri-color-error: #{$tavri-error};
+  --tavri-color-error-container: #{$tavri-error-container};
+  --tavri-color-on-error-container: #{$tavri-on-error-container};
+
+  // Superfícies
+  --tavri-color-bg: #{$tavri-bg};
+  --tavri-color-on-bg: #{$tavri-on-bg};
+  --tavri-color-surface: #{$tavri-surface};
+  --tavri-color-surface-dim: #{$tavri-surface-dim};
+  --tavri-color-surface-container-low: #{$tavri-surface-container-low};
+  --tavri-color-surface-container: #{$tavri-surface-container};
+  --tavri-color-surface-container-high: #{$tavri-surface-container-high};
+  --tavri-color-on-surface: #{$tavri-on-surface};
+  --tavri-color-on-surface-variant: #{$tavri-on-surface-variant};
+  --tavri-color-surface-variant: #{$tavri-surface-variant};
+
+  // Bordas
+  --tavri-color-outline: #{$tavri-outline};
+  --tavri-color-outline-variant: #{$tavri-outline-variant};
+
+  // Inverso
+  --tavri-color-inverse-surface: #{$tavri-inverse-surface};
+  --tavri-color-inverse-primary: #{$tavri-inverse-primary};
+
+  // Espaçamentos
+  --tavri-space-xs: #{$tavri-gutter-xs};
+  --tavri-space-sm: #{$tavri-gutter-sm};
+  --tavri-space-md: #{$tavri-gutter-md};
+  --tavri-space-lg: #{$tavri-gutter-lg};
+  --tavri-space-xl: #{$tavri-gutter-xl};
+  --tavri-space-section: #{$tavri-section};
+  --tavri-space-page-margin: #{$tavri-page-margin};
+
+  // Raio
+  --tavri-radius-sm: #{$tavri-radius-sm};
+  --tavri-radius: #{$tavri-radius};
+  --tavri-radius-md: #{$tavri-radius-md};
+  --tavri-radius-lg: #{$tavri-radius-lg};
+  --tavri-radius-xl: #{$tavri-radius-xl};
+  --tavri-radius-full: #{$tavri-radius-full};
+
+  // Layout
+  --tavri-sidebar-width: #{$tavri-sidebar-expanded};
+  --tavri-sidebar-width-collapsed: #{$tavri-sidebar-collapsed};
+  --tavri-header-height: #{$tavri-header-height};
+  --tavri-content-max-width: #{$tavri-content-max-width};
+
+  // Motion
+  --tavri-duration-fast: #{$tavri-duration-state-change};
+  --tavri-duration-normal: #{$tavri-duration-surface-enter};
+  --tavri-ease-standard: #{$tavri-ease-state-change};
+}
+
+// ----------------------------------------------------------------------------
+// Utilitários de tipografia (mixins para uso em componentes Angular)
+// ----------------------------------------------------------------------------
+@mixin tavri-type($token) {
+  @if $token == display-lg {
+    font-family: #{$tavri-font-sans};
+    font-size: 36px;
+    line-height: 42px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+  } @else if $token == headline-lg {
+    font-family: #{$tavri-font-sans};
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+  } @else if $token == headline-md {
+    font-family: #{$tavri-font-sans};
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: 600;
+    letter-spacing: -0.2px;
+  } @else if $token == headline-sm {
+    font-family: #{$tavri-font-sans};
+    font-size: 15px;
+    line-height: 20px;
+    font-weight: 600;
+    letter-spacing: -0.1px;
+  } @else if $token == body-lg {
+    font-family: #{$tavri-font-sans};
+    font-size: 15px;
+    line-height: 22px;
+    font-weight: 400;
+    letter-spacing: 0;
+  } @else if $token == body-md {
+    font-family: #{$tavri-font-sans};
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    letter-spacing: 0;
+  } @else if $token == body-sm {
+    font-family: #{$tavri-font-sans};
+    font-size: 12px;
+    line-height: 18px;
+    font-weight: 400;
+    letter-spacing: 0;
+  } @else if $token == label-lg {
+    font-family: #{$tavri-font-sans};
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+    letter-spacing: 0;
+  } @else if $token == label-md {
+    font-family: #{$tavri-font-sans};
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 500;
+    letter-spacing: 0;
+  } @else if $token == label-sm {
+    font-family: #{$tavri-font-sans};
+    font-size: 12px;
+    line-height: 14px;
+    font-weight: 500;
+    letter-spacing: 0.1px;
+  } @else if $token == mono-md {
+    font-family: #{$tavri-font-mono};
+    font-size: 13px;
+    line-height: 18px;
+    font-weight: 500;
+    letter-spacing: 0;
+  } @else if $token == mono-sm {
+    font-family: #{$tavri-font-mono};
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 500;
+    letter-spacing: 0.1px;
+  }
+}
+
+// ----------------------------------------------------------------------------
+// Classes utilitárias diretas (opcional, consumo rápido sem variáveis)
+// ----------------------------------------------------------------------------
+.tavri-bg { background-color: var(--tavri-color-bg); }
+.tavri-surface { background-color: var(--tavri-color-surface); }
+.tavri-surface-low { background-color: var(--tavri-color-surface-container-low); }
+.tavri-text-primary { color: var(--tavri-color-primary); }
+.tavri-text-on-surface { color: var(--tavri-color-on-surface); }
+.tavri-text-on-surface-variant { color: var(--tavri-color-on-surface-variant); }
+.tavri-border { border: 1px solid var(--tavri-color-outline-variant); }
+.tavri-radius { border-radius: var(--tavri-radius); }
+.tavri-radius-md { border-radius: var(--tavri-radius-md); }
+.tavri-radius-full { border-radius: var(--tavri-radius-full); }

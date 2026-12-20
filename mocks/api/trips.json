@@ -1,0 +1,9 @@
+{
+  "trips": [
+    { "id": 101, "company": "Transporte Sul Ltda", "origin": "São Paulo", "destination": "Rio de Janeiro", "datetime": "2024-03-15T08:00:00", "passengers": 5, "value": 25000, "status": "concluded", "statusTag": "success", "vehicle": "ABC-1234", "driver": "Carlos Silva" },
+    { "id": 102, "company": "Transporte Sul Ltda", "origin": "Belo Horizonte", "destination": "Campinas", "datetime": "2024-03-15T10:00:00", "passengers": 3, "value": 15000, "status": "in_progress", "statusTag": "warning", "vehicle": "DEF-5678", "driver": "Maria Santos" },
+    { "id": 103, "company": "Transporte Sul Ltda", "origin": "São Paulo", "destination": "Curitiba", "datetime": "2024-03-15T14:00:00", "passengers": 8, "value": 32000, "status": "scheduled", "statusTag": "info", "vehicle": "GHI-9012", "driver": "João Pereira" },
+    { "id": 104, "company": "Logística Norte S.A.", "origin": "Rio de Janeiro", "destination": "Belo Horizonte", "datetime": "2024-03-16T08:30:00", "passengers": 4, "value": 18000, "status": "scheduled", "statusTag": "info", "vehicle": "JKL-3456", "driver": "Ana Souza" },
+    { "id": 105, "company": "Expresso Leste ME", "origin": "Fortaleza", "destination": "Natal", "datetime": "2024-03-16T16:00:00", "passengers": 6, "value": 22000, "status": "scheduled", "statusTag": "info", "vehicle": "MNO-7890", "driver": "Pedro Almeida" }
+  ]
+}
