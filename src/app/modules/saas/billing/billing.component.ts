@@ -3,6 +3,17 @@ import { CommonModule, CurrencyPipe } from '@angular/common';
 import { ButtonModule } from 'primeng/button';
 import { TableModule } from 'primeng/table';
 import { TagModule } from 'primeng/tag';
+import { downloadCsv } from '../../../core/utils/csv';
+
+interface BillingInvoice {
+  tenant: string;
+  plan: string;
+  value: number;
+  dueDate: string;
+  status: 'ok' | 'pending' | 'overdue';
+  statusLabel: string;
+  charged?: boolean;
+}
 
 @Component({
   selector: 'app-billing',
@@ -15,9 +26,14 @@ import { TagModule } from 'primeng/tag';
         <p class="page-subtitle">Acompanhamento de assinaturas em aberto, inadimplência e tentativas de cobrança.</p>
       </div>
       <div class="header-actions">
-        <button pButton pRipple label="Exportar cobrança" icon="pi pi-download" class="p-button-secondary"></button>
+        <button pButton pRipple label="Exportar cobrança" icon="pi pi-download" class="p-button-secondary" (click)="exportBilling()"></button>
       </div>
     </section>
+
+    <div class="success-banner" *ngIf="successMessage">
+      <span class="material-symbols-outlined">check_circle</span>
+      <span>{{ successMessage }}</span>
+    </div>
 
     <section class="kpi-grid">
       <article class="kpi-card">
@@ -51,7 +67,9 @@ import { TagModule } from 'primeng/tag';
             <td class="mono">{{ inv.value | currency: 'BRL' }}</td>
             <td class="mono">{{ inv.dueDate }}</td>
             <td><p-tag [value]="inv.statusLabel" [severity]="inv.status === 'ok' ? 'success' : inv.status === 'pending' ? 'warn' : 'danger'"></p-tag></td>
-            <td style="text-align: right"><button pButton pRipple label="Cobrar" class="p-button-text p-button-sm"></button></td>
+            <td style="text-align: right">
+              <button pButton pRipple [label]="inv.charged ? 'Cobrar novamente' : 'Cobrar'" icon="pi pi-send" class="p-button-text p-button-sm" (click)="chargeInvoice(inv)"></button>
+            </td>
           </tr>
         </ng-template>
       </p-table>
@@ -60,10 +78,38 @@ import { TagModule } from 'primeng/tag';
   styles: [`:host { display: block; }`]
 })
 export class BillingComponent {
-  invoices = [
+  successMessage = '';
+  private successTimer?: ReturnType<typeof setTimeout>;
+
+  invoices: BillingInvoice[] = [
     { tenant: 'RotaSegura Mobilidade', plan: 'Starter', value: 790, dueDate: '11/12/2026', status: 'overdue', statusLabel: 'Vencida (8d)' },
     { tenant: 'TransCorp Paulista S.A.', plan: 'Pro', value: 1890, dueDate: '22/12/2026', status: 'pending', statusLabel: 'A vencer' },
     { tenant: 'TAVRI Transportes Ltda', plan: 'Enterprise', value: 3890, dueDate: '05/01/2027', status: 'ok', statusLabel: 'Em dia' },
     { tenant: 'Expresso Sul Fretamento', plan: 'Enterprise', value: 3890, dueDate: '10/01/2027', status: 'ok', statusLabel: 'Em dia' }
   ];
+
+  chargeInvoice(invoice: BillingInvoice): void {
+    invoice.charged = true;
+    this.invoices = [...this.invoices];
+    this.notify(`Cobrança enviada para ${invoice.tenant}.`);
+  }
+
+  exportBilling(): void {
+    downloadCsv(
+      'status_cobranca.csv',
+      ['Tenant', 'Plano', 'Valor', 'Vencimento', 'Situação'],
+      this.invoices.map(inv => [inv.tenant, inv.plan, inv.value, inv.dueDate, inv.statusLabel])
+    );
+    this.notify('Relatório de cobrança exportado em CSV.');
+  }
+
+  private notify(message: string): void {
+    this.successMessage = message;
+    if (this.successTimer) {
+      clearTimeout(this.successTimer);
+    }
+    this.successTimer = setTimeout(() => {
+      this.successMessage = '';
+    }, 4000);
+  }
 }

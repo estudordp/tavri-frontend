@@ -2,22 +2,35 @@ import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ButtonModule } from 'primeng/button';
 import { TableModule } from 'primeng/table';
-import { TagModule } from 'primeng/tag';
+import { downloadCsv } from '../../../core/utils/csv';
+
+interface UsageRow {
+  name: string;
+  trips: number;
+  vehicles: number;
+  storage: string;
+  usage: number;
+}
 
 @Component({
   selector: 'app-saas-usage',
   standalone: true,
-  imports: [CommonModule, ButtonModule, TableModule, TagModule],
+  imports: [CommonModule, ButtonModule, TableModule],
   template: `
     <section class="page-header">
       <div>
         <h1 class="page-title">Uso da Plataforma</h1>
-        <p class="page-subtitle">Telemetria agregada de viagens, armazenamento documental e consumo de franquias por tenant.</p>
+        <p class="page-subtitle">Telemetria agregada de viagens, armazenamento documental e chamadas de API.</p>
       </div>
       <div class="header-actions">
-        <button pButton pRipple label="Exportar telemetria" icon="pi pi-download" class="p-button-secondary"></button>
+        <button pButton pRipple label="Exportar telemetria" icon="pi pi-download" class="p-button-secondary" (click)="exportTelemetry()"></button>
       </div>
     </section>
+
+    <div class="success-banner" *ngIf="successMessage">
+      <span class="material-symbols-outlined">check_circle</span>
+      <span>{{ successMessage }}</span>
+    </div>
 
     <section class="kpi-grid">
       <article class="kpi-card">
@@ -68,10 +81,32 @@ import { TagModule } from 'primeng/tag';
   `]
 })
 export class SaasUsageComponent {
-  rows = [
+  successMessage = '';
+  private successTimer?: ReturnType<typeof setTimeout>;
+
+  rows: UsageRow[] = [
     { name: 'TAVRI Transportes Ltda', trips: 12840, vehicles: 48, storage: '420 GB', usage: 80 },
     { name: 'Expresso Sul Fretamento', trips: 10220, vehicles: 74, storage: '680 GB', usage: 74 },
     { name: 'TransCorp Paulista S.A.', trips: 9640, vehicles: 29, storage: '310 GB', usage: 84 },
     { name: 'RotaSegura Mobilidade', trips: 2480, vehicles: 11, storage: '96 GB', usage: 73 }
   ];
+
+  exportTelemetry(): void {
+    downloadCsv(
+      'telemetria_plataforma.csv',
+      ['Transportadora', 'Viagens no mês', 'Veículos ativos', 'Armazenamento', 'Consumo da franquia (%)'],
+      this.rows.map(row => [row.name, row.trips, row.vehicles, row.storage, row.usage])
+    );
+    this.notify('Telemetria exportada em CSV.');
+  }
+
+  private notify(message: string): void {
+    this.successMessage = message;
+    if (this.successTimer) {
+      clearTimeout(this.successTimer);
+    }
+    this.successTimer = setTimeout(() => {
+      this.successMessage = '';
+    }, 4000);
+  }
 }

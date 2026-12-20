@@ -24,7 +24,7 @@ interface SupportTicket {
     <section class="page-header">
       <div>
         <h1 class="page-title">Suporte e Chamados</h1>
-        <p class="page-subtitle">Atendimento a transportadoras com SLA de resposta e acompanhamento de incidentes críticos.</p>
+        <p class="page-subtitle">Fila de atendimento técnico escalado pelos administradores dos tenants.</p>
       </div>
     </section>
 
@@ -84,6 +84,7 @@ interface SupportTicket {
 export class SaasSupportComponent {
   selectedStatus = 'all';
   successMessage = '';
+  private successTimer?: ReturnType<typeof setTimeout>;
 
   tickets: SupportTicket[] = [
     { id: 'SUP-2041', tenant: 'Expresso Sul Fretamento', subject: 'Limite de frota atingido (74/100 veículos)', priority: 'critical', openedAt: '19/12/2026 08:20', status: 'open', owner: 'Nível 2 · Infra' },
@@ -121,6 +122,16 @@ export class SaasSupportComponent {
   advance(ticket: SupportTicket) {
     ticket.status = ticket.status === 'open' ? 'in_progress' : 'resolved';
     this.tickets = [...this.tickets];
-    this.successMessage = `Chamado ${ticket.id} atualizado.`;
+    this.notify(`Chamado ${ticket.id} atualizado.`);
+  }
+
+  private notify(message: string): void {
+    this.successMessage = message;
+    if (this.successTimer) {
+      clearTimeout(this.successTimer);
+    }
+    this.successTimer = setTimeout(() => {
+      this.successMessage = '';
+    }, 4000);
   }
 }
