@@ -156,6 +156,7 @@ interface SupportTicket {
           <label for="ticket-entry">Descrever problema / andamento do atendimento</label>
           <textarea id="ticket-entry" name="ticketEntry" rows="3" pTextarea [(ngModel)]="ticketEntry" placeholder="Digite o diagnóstico, o problema relatado ou a atualização do atendimento..."></textarea>
           <div class="compose-actions">
+            <button pButton pRipple label="Fechar" class="p-button-secondary p-button-sm" (click)="closeTicket()"></button>
             <button pButton pRipple label="Registrar no histórico" icon="pi pi-send" class="p-button-primary p-button-sm" [disabled]="!ticketEntry.trim()" (click)="addEntry()"></button>
           </div>
         </div>
@@ -165,11 +166,10 @@ interface SupportTicket {
             <span class="material-symbols-outlined">task_alt</span>
             <span>Chamado resolvido. Consulte a linha de acontecimentos acima.</span>
           </div>
-          <button pButton pRipple label="Reabrir chamado" icon="pi pi-refresh" class="p-button-secondary p-button-sm" (click)="reopenTicket()"></button>
-        </div>
-
-        <div class="dialog-actions">
-          <button pButton pRipple label="Fechar" class="p-button-secondary" (click)="closeTicket()"></button>
+          <div class="resolved-actions">
+            <button pButton pRipple label="Fechar" class="p-button-secondary p-button-sm" (click)="closeTicket()"></button>
+            <button pButton pRipple label="Reabrir chamado" icon="pi pi-refresh" class="p-button-secondary p-button-sm" (click)="reopenTicket()"></button>
+          </div>
         </div>
       </div>
     </p-dialog>
@@ -229,13 +229,15 @@ interface SupportTicket {
     .compose-section { display: flex; flex-direction: column; gap: 7px; padding-top: 12px; border-top: 1px solid var(--surface-border); }
     .compose-section label { font-size: 12px; font-weight: 600; color: var(--text-color); }
     .compose-section textarea { width: 100%; box-sizing: border-box; font-family: var(--font-family); font-size: 12px; resize: vertical; }
-    .compose-actions { display: flex; justify-content: flex-end; }
+    .compose-actions { display: flex; align-items: center; justify-content: flex-end; gap: 8px; }
     .resolved-box { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px; border: 1px solid var(--surface-border); border-radius: var(--border-radius-md); background: var(--tavri-success-container); }
+    .resolved-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
     .resolved-info { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 500; color: var(--tavri-on-success-container); }
     .resolved-info .material-symbols-outlined { font-size: 18px; }
     @media (max-width: 640px) {
       .ticket-meta { grid-template-columns: 1fr 1fr; }
       .resolved-box { flex-direction: column; align-items: flex-start; }
+      .compose-actions, .resolved-actions { flex-wrap: wrap; }
     }
   `]
 })
