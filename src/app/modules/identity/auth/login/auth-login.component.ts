@@ -13,6 +13,7 @@ import { AuthService } from '../../../../core/services/auth.service';
       <aside class="brand-panel">
         <div class="brand-panel-glow brand-panel-glow-top"></div>
         <div class="brand-panel-glow brand-panel-glow-bottom"></div>
+        <div class="brand-grid" aria-hidden="true"></div>
 
         <div class="brand-panel-content">
           <img class="brand-logo" src="assets/brand/tavri-logo-stacked.png" alt="TAVRI">
@@ -32,20 +33,38 @@ import { AuthService } from '../../../../core/services/auth.service';
           <ul class="brand-highlights">
             <li>
               <span class="highlight-icon"><span class="material-symbols-outlined">route</span></span>
-              <span>Programação, viagens e ocorrências integradas</span>
+              <div class="highlight-copy">
+                <strong>Programação e operação</strong>
+                <span>Viagens, escalas e ocorrências integradas em tempo real.</span>
+              </div>
             </li>
             <li>
               <span class="highlight-icon"><span class="material-symbols-outlined">groups</span></span>
-              <span>Portal da empresa contratante e app do motorista</span>
+              <div class="highlight-copy">
+                <strong>Portal e app do motorista</strong>
+                <span>Experiência conectada para contratante e motorista.</span>
+              </div>
             </li>
             <li>
               <span class="highlight-icon"><span class="material-symbols-outlined">monitoring</span></span>
-              <span>Indicadores executivos e relatórios em tempo real</span>
+              <div class="highlight-copy">
+                <strong>Gestão e indicadores</strong>
+                <span>Contratos, financeiro e relatórios em uma só plataforma.</span>
+              </div>
             </li>
           </ul>
+
+          <div class="brand-stats" aria-label="Indicadores da plataforma">
+            <div><strong>128</strong><span>transportadoras ativas</span></div>
+            <div><strong>1.840</strong><span>veículos monitorados</span></div>
+            <div><strong>99,98%</strong><span>disponibilidade da API</span></div>
+          </div>
         </div>
 
-        <p class="brand-panel-footer">© 2026 TAVRI Tecnologia · Todos os direitos reservados</p>
+        <footer class="brand-panel-footer">
+          <span>© 2026 TAVRI Tecnologia · Todos os direitos reservados</span>
+          <span class="brand-status"><i></i> Operação ativa 24/7</span>
+        </footer>
       </aside>
 
       <main class="login-panel">
@@ -185,8 +204,19 @@ import { AuthService } from '../../../../core/services/auth.service';
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      padding: 44px 56px 32px;
+      padding: 32px 52px 26px;
       box-sizing: border-box;
+    }
+    .brand-grid {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+      background-size: 52px 52px;
+      mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.8), transparent 74%);
+      -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.8), transparent 74%);
     }
     .brand-panel-glow {
       position: absolute;
@@ -195,29 +225,32 @@ import { AuthService } from '../../../../core/services/auth.service';
       filter: blur(2px);
     }
     .brand-panel-glow-top {
-      width: 520px;
-      height: 520px;
-      top: -220px;
-      right: -200px;
-      background: radial-gradient(circle, rgba(100, 132, 158, 0.3) 0%, rgba(100, 132, 158, 0) 70%);
+      width: 560px;
+      height: 560px;
+      top: -260px;
+      right: -220px;
+      background: radial-gradient(circle, rgba(100, 132, 158, 0.26) 0%, rgba(100, 132, 158, 0) 70%);
     }
     .brand-panel-glow-bottom {
-      width: 420px;
-      height: 420px;
-      bottom: -180px;
-      left: -160px;
-      background: radial-gradient(circle, rgba(245, 166, 35, 0.14) 0%, rgba(245, 166, 35, 0) 70%);
+      width: 460px;
+      height: 460px;
+      bottom: -200px;
+      left: -180px;
+      background: radial-gradient(circle, rgba(245, 166, 35, 0.13) 0%, rgba(245, 166, 35, 0) 70%);
     }
     .brand-panel-content {
       position: relative;
       z-index: 1;
       display: flex;
       flex-direction: column;
-      gap: 44px;
-      max-width: 460px;
+      justify-content: center;
+      gap: 26px;
+      max-width: 450px;
+      width: 100%;
+      flex: 1;
     }
     .brand-logo {
-      width: 196px;
+      width: 108px;
       height: auto;
       display: block;
       object-fit: contain;
@@ -225,30 +258,41 @@ import { AuthService } from '../../../../core/services/auth.service';
     .brand-copy {
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 12px;
     }
     .brand-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
       margin: 0;
-      font-size: 11px;
+      font-size: 10px;
       font-weight: 700;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: rgba(255, 255, 255, 0.62);
+      color: rgba(255, 255, 255, 0.58);
+    }
+    .brand-eyebrow::before {
+      content: '';
+      width: 18px;
+      height: 1px;
+      background: var(--tavri-color-accent);
+      flex-shrink: 0;
     }
     .brand-headline {
       margin: 0;
-      font-size: 32px;
+      font-size: 30px;
       line-height: 1.22;
       font-weight: 700;
       letter-spacing: -0.025em;
       color: #FFFFFF;
+      max-width: 430px;
     }
     .brand-subtitle {
       margin: 0;
-      font-size: 14px;
+      font-size: 13px;
       line-height: 1.65;
-      color: rgba(255, 255, 255, 0.72);
-      max-width: 400px;
+      color: rgba(255, 255, 255, 0.64);
+      max-width: 380px;
     }
     .brand-highlights {
       list-style: none;
@@ -256,22 +300,28 @@ import { AuthService } from '../../../../core/services/auth.service';
       margin: 0;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 10px;
     }
     .brand-highlights li {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 12px;
-      font-size: 13px;
-      font-weight: 500;
-      color: rgba(255, 255, 255, 0.84);
+      padding: 11px 13px;
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(255, 255, 255, 0.075);
+      border-radius: 12px;
+      transition: background-color 160ms ease, border-color 160ms ease;
+    }
+    .brand-highlights li:hover {
+      background: rgba(255, 255, 255, 0.065);
+      border-color: rgba(255, 255, 255, 0.14);
     }
     .highlight-icon {
       width: 34px;
       height: 34px;
       border-radius: 10px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(245, 166, 35, 0.12);
+      border: 1px solid rgba(245, 166, 35, 0.22);
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -281,12 +331,72 @@ import { AuthService } from '../../../../core/services/auth.service';
       font-size: 18px;
       color: #F5A623;
     }
+    .highlight-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+    .highlight-copy strong {
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 1.35;
+      color: rgba(255, 255, 255, 0.92);
+    }
+    .highlight-copy span {
+      font-size: 11px;
+      line-height: 1.45;
+      color: rgba(255, 255, 255, 0.56);
+    }
+    .brand-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .brand-stats div {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .brand-stats strong {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+      font-variant-numeric: tabular-nums;
+    }
+    .brand-stats span {
+      font-size: 10px;
+      line-height: 1.4;
+      color: rgba(255, 255, 255, 0.5);
+    }
     .brand-panel-footer {
       position: relative;
       z-index: 1;
-      margin: 0;
-      font-size: 11px;
-      color: rgba(255, 255, 255, 0.42);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 20px 0 0;
+      font-size: 10px;
+      color: rgba(255, 255, 255, 0.4);
+    }
+    .brand-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: rgba(255, 255, 255, 0.5);
+      white-space: nowrap;
+    }
+    .brand-status i {
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #34D399;
+      box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.14);
     }
 
     /* Right form panel */
