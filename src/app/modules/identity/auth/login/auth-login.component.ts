@@ -16,7 +16,7 @@ import { AuthService } from '../../../../core/services/auth.service';
         <div class="brand-grid" aria-hidden="true"></div>
 
         <div class="brand-panel-content">
-          <img class="brand-logo" src="assets/brand/tavri-logo-stacked.png" alt="TAVRI">
+          <img class="brand-logo" src="assets/brand/tavri-logo-horizontal.png" alt="TAVRI">
 
           <div class="brand-copy">
             <p class="brand-eyebrow">Plataforma SaaS de transporte corporativo</p>
@@ -250,7 +250,7 @@ import { AuthService } from '../../../../core/services/auth.service';
       flex: 1;
     }
     .brand-logo {
-      width: 108px;
+      width: 176px;
       height: auto;
       display: block;
       object-fit: contain;
